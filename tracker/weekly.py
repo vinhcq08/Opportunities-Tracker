@@ -22,7 +22,7 @@ KIND_TEXT = {
     "summer_research": "Summer research", "summer_school": "Summer school", "hackathon": "Hackathon",
     "challenge": "Innovation challenge", "business_comp": "Business competition", "underclassmen": "Year 1–2 program",
     "insight": "Insight program", "open_source": "Open source", "scholarship": "Scholarship",
-    "travel_grant": "Travel grant", "contest": "Contest", "internship": "Internship",
+    "travel_grant": "Travel grant", "contest": "Contest", "internship": "Internship", "quant": "Quant competition",
 }
 # The dashboard's colours, as Discord embed colours.
 COLORS = {"closing": 0xFF6A4D, "new": 0xC6F432, "updates": 0xB9C6FF, "health": 0xFFC23D, "quiet": 0x2B3BFF}

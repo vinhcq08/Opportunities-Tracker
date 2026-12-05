@@ -14,6 +14,9 @@ CHALLENGE_GOV = [
     "https://www.challenge.gov/api/challenges?status=active",
 ]
 US_ONLY = re.compile(r"citizen|permanent resident|united states|u\.s\.|\bUS\b", re.I)
+QUANT_ORGS = re.compile(
+    r"jane street|optiver|two sigma|g-research|hudson river|jump trading|citadel|susquehanna|\bsig\b|drw|akuna|"
+    r"\bimc\b|worldquant|man group|squarepoint|de shaw|d\. e\. shaw|tower research|qube|jpx|ubiquant", re.I)
 OPEN = re.compile(r"open to (?:all|anyone|individuals worldwide)|international|global|any country", re.I)
 
 
@@ -37,10 +40,11 @@ def parse_kaggle(comps: list[dict]) -> list[dict]:
         if category in {"gettingstarted", "playground", "inclass"}:
             continue
         deadline = (c.get("deadline") or "")[:10] or None
+        quant = QUANT_ORGS.search(f"{c.get('organizationName') or ''} {c.get('title') or ''}")
         items.append(normalize({
             "id": f"kaggle-{slug(ref)}",
             "source": "kaggle",
-            "kind": "challenge",
+            "kind": "quant" if quant else "challenge",
             "org": c.get("organizationName") or "Kaggle",
             "org_type": "big_tech",
             "featured": bool(c.get("reward")) and "usd" in str(c.get("reward", "")).lower(),

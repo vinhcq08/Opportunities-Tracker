@@ -11,7 +11,8 @@
 #
 # FIELD VALUES
 #   kind:            underclassmen | insight | internship | open_source | summer_research |
-#                    summer_school | scholarship | travel_grant | hackathon | challenge | business_comp | contest
+#                    summer_school | scholarship | travel_grant | hackathon | challenge | business_comp | contest |
+#                    quant (trading and quant-research competitions)
 #   org_type:        big_tech | government_space | university | nonprofit | local_company | other
 #   region:          asia | europe | north_america | middle_east | global
 #   format:          online | in_person | hybrid
@@ -860,3 +861,136 @@ programs:
     nationality_ok: global
     window: [6, 7, 8, 9]
     notes: For women and non-binary students. The 2026 deadline was 25 Sep 2026; the 2027 call usually opens mid-year. Needs a US visa.
+
+  # ---------------------------------------------------------------- quant & trading competitions
+  - id: imc-prosperity
+    kind: quant
+    org: IMC Trading
+    org_type: big_tech
+    featured: true
+    name: IMC Prosperity (global trading challenge)
+    url: https://www.imc.com/ap/prosperity
+    summary: Online algorithmic and manual trading game on a simulated market, about two weeks in April; teams of university students.
+    region: global
+    format: online
+    funding: free
+    prize: Cash prizes for the top teams
+    team_size: "1–5"
+    themes: [trading, python, market making]
+    nationality_ok: global
+    enrollment_req: any
+    window: [2, 3, 4]
+    notes: "Open to university STEM students worldwide (2026: Prosperity 4, 14–30 April). Top-25 teams are validated before prizes; staff of trading firms are excluded."
+
+  - id: worldquant-iqc
+    kind: quant
+    org: WorldQuant BRAIN
+    org_type: big_tech
+    featured: true
+    name: International Quant Championship (IQC)
+    url: https://www.worldquant.com/iqc/
+    summary: Build alpha signals on the WorldQuant BRAIN platform; online Stage 1, then national/regional rounds and a global final in Singapore.
+    region: global
+    format: hybrid
+    funding: free
+    prize: Prize pool plus BRAIN research-consultant offers
+    team_size: "1–4, same university"
+    themes: [alpha research, quant finance]
+    nationality_ok: global
+    enrollment_req: any
+    window: [2, 3, 4, 5]
+    notes: "University students and early-career professionals aged 18+. Vietnamese teams reached the 2024 and 2025 global finals. 2026 Stage 1 ran 17 March – 18 May."
+
+  - id: stevens-hftc
+    kind: quant
+    org: Stevens Institute of Technology
+    org_type: university
+    featured: false
+    name: Stevens High Frequency Trading Competition
+    url: https://fsc.stevens.edu/hftc/
+    summary: Build a high-frequency trading algorithm in Python; technical assessment, then a March–May competition.
+    region: global
+    format: online
+    funding: fee_required
+    prize: "$4,800 prize pool"
+    team_size: "1–4"
+    themes: [hft, python, algorithmic trading]
+    nationality_ok: global
+    enrollment_req: any
+    deadline: 2027-02-15
+    window: [12, 1, 2]
+    notes: "2027 listing says open to undergraduate and graduate students worldwide; $250 per team if selected; every member needs Python and GitHub."
+
+  - id: rotman-ritc
+    kind: quant
+    org: University of Toronto, Rotman School
+    org_type: university
+    featured: true
+    name: Rotman International Trading Competition (RITC)
+    url: https://inside.rotman.utoronto.ca/financelab/
+    summary: Three-day team trading competition in Toronto (February) with case-based algorithmic and outcry trading; university teams from around the world.
+    region: north_america
+    country: Canada
+    city: Toronto
+    format: in_person
+    funding: fee_required
+    themes: [trading, algorithmic trading]
+    nationality_ok: global
+    enrollment_req: unknown
+    window: [9, 10, 11]
+    notes: "Entry is per university team (often through a finance or trading club); 2026 top five included Chulalongkorn University. Check how a university registers a team."
+
+  - id: rotman-retc
+    kind: quant
+    org: LUISS University
+    org_type: university
+    featured: false
+    name: Rotman European Trading Competition (RETC)
+    url: https://retc.luiss.it/
+    summary: Team trading competition in Rome using Rotman's trading cases; a stepping stone to RITC.
+    region: europe
+    country: Italy
+    city: Rome
+    format: in_person
+    funding: fee_required
+    themes: [trading]
+    nationality_ok: unknown
+    enrollment_req: unknown
+    deadline: 2027-06-30
+    window: [3, 4, 5, 6]
+    notes: "2027 edition 29–31 July in Rome; registration closes 30 June 2027 or when 42 teams have registered. Check whether non-European universities can enter."
+
+  - id: citadel-asia-datathon
+    kind: quant
+    org: Citadel | Citadel Securities
+    org_type: big_tech
+    featured: true
+    name: Citadel Asia Datathon
+    url: https://www.citadel.com/careers/programs-and-events/datathons/
+    summary: Team data-science competition on real datasets; a recruiting event for quant research roles.
+    region: asia
+    format: hybrid
+    funding: free
+    themes: [data science, quant research]
+    nationality_ok: global
+    enrollment_req: vn_university_ok
+    class_years: [3, 4]
+    window: [1, 2, 3, 8, 9, 10]
+    notes: "Undergraduates at universities in Asia/Asia-Pacific; the latest cycle wanted graduation between Dec 2026 and Jun 2028, so it usually suits year 3–4."
+
+  - id: cme-university-trading-challenge
+    kind: quant
+    org: CME Group
+    org_type: big_tech
+    featured: true
+    name: CME Group University Trading Challenge
+    url: https://www.cmegroup.com/events/university-trading-challenge.html
+    summary: Free online futures-trading competition on a simulated platform for university teams, held each October.
+    region: global
+    format: online
+    funding: free
+    themes: [futures, trading]
+    nationality_ok: unknown
+    enrollment_req: any
+    window: [7, 8, 9]
+    notes: "2026 edition ran 4–30 October. Check the rules for country eligibility before registering."

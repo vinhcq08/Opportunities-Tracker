@@ -153,3 +153,39 @@ def test_run_sends_once_per_week_and_waits_when_no_channel(tmp_path, monkeypatch
 def test_repo_sends_weekly_only_by_default():
     settings = run.load_yaml(run.ROOT / "sources.yaml")["notifications"]
     assert settings == {"weekly_digest": True, "every_run": False}
+
+
+# ---- quant competitions and the removed UIT feed (Dec 2026)
+
+def test_uit_forum_feed_is_removed():
+    feeds = run.load_yaml(run.ROOT / "sources.yaml")["feeds"]
+    assert not any("uit.edu.vn" in f["url"] for f in feeds)
+
+
+def test_quant_competitions_are_in_the_registry_and_labelled():
+    from tracker import eligibility
+    from tracker.sources import registry
+
+    programs = {p["id"]: p for p in registry.fetch(registry.load(run.ROOT / "programs.yaml"), dt.date(2026, 12, 5), offline=True)}
+    quant = {pid for pid, p in programs.items() if p["kind"] == "quant"}
+    assert {"imc-prosperity", "worldquant-iqc", "stevens-hftc", "rotman-ritc", "citadel-asia-datathon"} <= quant
+    labelled = {p["id"]: p for p in eligibility.apply(list(programs.values()), {"country": "VN", "year": 2}) if p["kind"] == "quant"}
+    assert labelled["imc-prosperity"]["eligible_for_me"] == "likely"
+    assert labelled["citadel-asia-datathon"]["eligible_for_me"] == "check"      # years 3–4 only
+    assert labelled["rotman-ritc"]["eligible_for_me"] == "check"                # entry rules unclear
+    assert "university team" in labelled["rotman-ritc"]["elig_reasons"][0]
+
+
+def test_quant_contests_are_recognised_in_feeds_and_kaggle():
+    from tracker.sources import aggregators, prizes
+
+    kind = lambda title: next((k for rx, k in aggregators.KIND_RULES if rx.search(title)), None)
+    assert kind("Global Trading Competition 2027 for Students") == "quant"
+    assert kind("International Quant Championship 2027") == "quant"
+    assert kind("AI Hackathon 2027") == "hackathon"
+    comps = prizes.parse_kaggle([
+        {"ref": "jane-street-forecasting", "title": "Real-Time Market Data Forecasting", "organizationName": "Jane Street Group",
+         "category": "featured", "deadline": "2027-01-10T23:59:00Z", "reward": "$100,000 USD"},
+        {"ref": "rsna-xray", "title": "Chest X-ray detection", "organizationName": "RSNA", "category": "featured"},
+    ])
+    assert [c["kind"] for c in comps] == ["quant", "challenge"]

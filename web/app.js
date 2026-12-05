@@ -24,12 +24,13 @@
     travel_grant: { label: "Travel grant", bg: "coral" },
     contest: { label: "Contest", bg: "peri" },
     internship: { label: "Internship", bg: "sand" },
+    quant: { label: "Quant & trading", bg: "yellow" },
   };
   const REGION_BG = { asia: "coral", europe: "peri", north_america: "lime", middle_east: "yellow", global: "sand" };
   const REGION_LABEL = { asia: "Asia", europe: "Europe", north_america: "North America", middle_east: "Middle East", global: "Global" };
   const ELIG_LABEL = { eligible: "VN ✓ Eligible", likely: "Likely", check: "Check rules", not_eligible: "Not eligible", ignore: "Ignored" };
   const FUND_LABEL = { fully_funded: "Fully funded", stipend: "Stipend", travel_covered: "Travel covered", free: "Free to enter", fee_required: "Fee" };
-  const COMPETE = ["hackathon", "challenge", "business_comp", "contest"];
+  const COMPETE = ["hackathon", "challenge", "business_comp", "contest", "quant"];
   const SUMMER = ["summer_research", "summer_school", "scholarship", "travel_grant"];
   const TECH = ["insight", "open_source", "underclassmen", "internship"];
 
@@ -440,7 +441,7 @@
     if (u.onlineOnly) list = list.filter((i) => i.format === "online" || i.format === "hybrid");
     if (u.inVietnam) list = list.filter((i) => /viet|hanoi|ho chi minh|da nang/i.test(`${i.country} ${i.city} ${i.summary}`));
     list.sort(bySoonest);
-    const types = [["all", "All"], ["hackathon", "Hackathons"], ["challenge", "Innovation"], ["business_comp", "Business"], ["contest", "Contests"]];
+    const types = [["all", "All"], ["hackathon", "Hackathons"], ["challenge", "Innovation"], ["business_comp", "Business"], ["quant", "Quant & trading"], ["contest", "Contests"]];
     return `
     <div class="row" style="justify-content:space-between;align-items:flex-end;gap:16px">
       <h1 class="h headline">Build. Pitch.<br><em>Win.</em></h1>
@@ -465,6 +466,9 @@
     const named = vis.filter((i) => i.source === "registry" && i.kind !== "insight" && i.kind !== "open_source");
     const roles = vis.filter((i) => i.source !== "registry");
     const rolesLimit = state.limits.roles || PAGE;
+    // Quant competitions live in Compete; they are shown here too because quant firms recruit from them.
+    const quantAll = items(["quant"]);
+    const quant = quantAll.filter(isVisible).sort(bySoonest);
     return `
     <div class="row" style="justify-content:space-between;align-items:flex-end;gap:16px">
       <h1 class="h headline">Tech &amp; quant.<br><em>Get in early.</em></h1>
@@ -472,6 +476,9 @@
     </div>
     <section><h2 class="k" style="margin:0 0 12px">Insight programs · Year 1–2</h2>
       ${collection(insight, "insight") || empty("No insight programs open to you right now")}
+    </section>
+    <section><h2 class="k" style="margin:0 0 12px">Quant &amp; trading competitions · a way into quant firms</h2>
+      ${collection(quant, "quant") || empty("No quant competitions open to you right now")}
     </section>
     <section><h2 class="k" style="margin:0 0 12px">Open source &amp; remote · paid, from anywhere</h2>
       ${collection(oss, "oss") || empty("No open-source programs right now")}

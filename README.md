@@ -9,7 +9,7 @@ Every 6 hours a GitHub Action checks the sources, works out eligibility, records
 | Source | What | File |
 |---|---|---|
 | Curated list | Named programs: summer research, scholarships, insight programs, open-source programs, contests, competitions. Each official page is watched for "applications open/closed". | `programs.yaml` |
-| Opportunity sites | RSS from global and Vietnamese opportunity sites; items go to the Review tab | `sources.yaml` → `feeds` |
+| Opportunity sites | RSS from global opportunity sites; items go to the Review tab | `sources.yaml` → `feeds` |
 | Job boards | Greenhouse and Lever boards, internships in Vietnam/Singapore only | `sources.yaml` → `job_boards` |
 | Devpost, MLH | Hackathons, online or in Asia | `tracker/sources/` |
 | Kaggle, Challenge.gov | Competitions and prize challenges | `sources.yaml` |

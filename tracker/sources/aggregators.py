@@ -43,6 +43,8 @@ STOP = {"the", "and", "for", "program", "programme", "2026", "2027", "2028", "fu
         "summer", "internship", "internships", "scholarship", "scholarships", "fellowship", "student", "students"}
 
 KIND_RULES = [
+    (re.compile(r"trading (?:competition|challenge|contest|championship)|quant(?:itative)?(?: finance| trading| research)? "
+                r"(?:competition|challenge|championship|invitational|olympiad)|datathon", re.I), "quant"),
     (re.compile(r"hackathon", re.I), "hackathon"),
     (re.compile(r"olympiad|contest|cuộc thi", re.I), "contest"),
     (re.compile(r"scholarship|fellowship|học bổng", re.I), "scholarship"),

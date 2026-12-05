@@ -59,6 +59,8 @@ def assess(item: dict, profile: dict, overrides: dict | None = None) -> tuple[st
             return "eligible", ["Open to students in Vietnam (verified)"]
         return "likely", ["Rules look open to students in Vietnam; not verified yet"]
 
+    if enr == "unknown":
+        return "check", [item.get("notes") or "Who can enter is not confirmed yet"]
     return "check", ["Could not decide from the rules"]
 
 
