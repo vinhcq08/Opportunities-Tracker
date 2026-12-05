@@ -1,19 +1,18 @@
 {
- "generated_at": "2026-12-05T07:39:53+00:00",
+ "generated_at": "2026-12-05T09:11:43+00:00",
  "profile": {
   "country": "VN",
   "year": 2,
   "timezone": "Asia/Ho_Chi_Minh"
  },
  "sources": {
-  "registry": "54 items",
+  "registry": "61 items",
   "kaggle": "skipped (add KAGGLE_USERNAME and KAGGLE_KEY secrets to turn on)",
   "devpost": "40 items",
   "mlh": "0 items",
   "simplify": "4 items",
   "Opportunity Desk": "2 items",
   "Opportunities Corners": "4 items",
-  "UIT forum (latest)": "8 items",
   "greenhouse:janestreet": "0 items",
   "greenhouse:optiver": "0 items",
   "greenhouse:imc": "0 items",
@@ -75,7 +74,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-17T17:09:19+00:00",
-   "last_checked": "2026-12-05T07:40:11+00:00"
+   "last_checked": "2026-12-05T09:12:01+00:00"
   },
   {
    "id": "ibm-call-for-code",
@@ -128,7 +127,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-12-04T07:52:44+00:00",
-   "last_checked": "2026-12-05T07:40:10+00:00"
+   "last_checked": "2026-12-05T09:12:00+00:00"
   },
   {
    "id": "imagine-cup",
@@ -177,7 +176,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": "2026-12-05T07:40:08+00:00"
+   "last_checked": "2026-12-05T09:11:58+00:00"
   },
   {
    "id": "james-dyson-award",
@@ -227,7 +226,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-11-17T17:44:54+00:00",
-   "last_checked": "2026-12-05T07:40:27+00:00"
+   "last_checked": "2026-12-05T09:12:13+00:00"
   },
   {
    "id": "kaggle-competitions",
@@ -284,7 +283,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-17T17:09:19+00:00",
-   "last_checked": "2026-12-05T07:40:10+00:00"
+   "last_checked": "2026-12-05T09:12:00+00:00"
   },
   {
    "id": "mit-solve",
@@ -333,7 +332,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-12-03T07:10:00+00:00",
-   "last_checked": "2026-12-05T07:40:08+00:00"
+   "last_checked": "2026-12-05T09:11:58+00:00"
   },
   {
    "id": "openideo-challenges",
@@ -390,7 +389,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-12-04T07:52:44+00:00",
-   "last_checked": "2026-12-05T07:40:28+00:00"
+   "last_checked": "2026-12-05T09:12:15+00:00"
   },
   {
    "id": "google-solution-challenge",
@@ -438,7 +437,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-19T00:20:29+00:00",
-   "last_checked": "2026-12-05T07:40:09+00:00"
+   "last_checked": "2026-12-05T09:11:59+00:00"
   },
   {
    "id": "stanford-longevity-design-challenge",
@@ -486,7 +485,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-12-02T02:17:29+00:00",
-   "last_checked": "2026-12-05T07:40:26+00:00"
+   "last_checked": "2026-12-05T09:12:13+00:00"
   },
   {
    "id": "undergraduate-awards",
@@ -536,7 +535,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-12-03T07:10:00+00:00",
-   "last_checked": "2026-12-05T07:40:27+00:00"
+   "last_checked": "2026-12-05T09:12:13+00:00"
   },
   {
    "id": "rss-https-opportunitydesk-org-2026-12-04-global-undergraduate-ex",
@@ -637,51 +636,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-12-01T01:56:40+00:00",
-   "last_checked": "2026-12-05T07:40:28+00:00"
-  },
-  {
-   "id": "rss-https-forum-uit-edu-vn-t-tdmu-moi-sv-tham-gia-cuoc-thi-sang-",
-   "source": "feed: UIT forum (latest)",
-   "kind": "contest",
-   "org": "UIT forum (latest)",
-   "org_type": "other",
-   "featured": false,
-   "name": "[TDMU] Mời SV tham gia cuộc thi sáng tác ca khúc“AI - Âm nhạc và quyền tác giả” dành cho học sinh, sinh viên\"",
-   "url": "https://forum.uit.edu.vn/t/tdmu-moi-sv-tham-gia-cuoc-thi-sang-tac-ca-khuc-ai-am-nhac-va-quyen-tac-gia-danh-cho-hoc-sinh-sinh-vien/165263",
-   "summary": "Nguồn: Trường Đại học Thủ Dầu Một phát động Cuộc thi sáng tác ca khúc “AI - Âm nhạc và quyền tác giả” dành cho học sinh, sinh viên Nhằm khuyến khích tinh thần sáng tạo, thúc đẩy ứng dụng trí tuệ nhân tạo (AI) trong lĩnh …",
-   "region": "asia",
-   "country": "Vietnam",
-   "city": "",
-   "format": "in_person",
-   "class_years": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "nationality_ok": "unknown",
-   "enrollment_req": "any",
-   "funding": "",
-   "prize": "",
-   "team_size": "",
-   "themes": [],
-   "status": "unknown",
-   "window": [],
-   "deadline": null,
-   "verified": false,
-   "manual_check": false,
-   "deadline_confirmed": false,
-   "notes": "No eligibility text found in the post. Read the official page before deciding.",
-   "eligible_for_me": "check",
-   "elig_reasons": [
-    "Eligibility text not confirmed yet"
-   ],
-   "page_hash": null,
-   "elig_hash": null,
-   "fetch_error": null,
-   "first_seen": "2026-11-29T07:21:14+00:00",
-   "last_changed": "2026-11-29T07:21:14+00:00",
-   "last_checked": null
+   "last_checked": "2026-12-05T09:12:15+00:00"
   },
   {
    "id": "icpc-asia-vietnam",
@@ -730,7 +685,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-18T11:56:00+00:00",
    "last_changed": "2026-12-01T01:56:40+00:00",
-   "last_checked": "2026-12-05T07:40:35+00:00"
+   "last_checked": "2026-12-05T09:12:20+00:00"
   },
   {
    "id": "vnoi-olympiad",
@@ -779,7 +734,7 @@
    "fetch_error": "HTTP 403",
    "first_seen": "2026-11-18T11:56:00+00:00",
    "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": "2026-12-05T07:40:35+00:00"
+   "last_checked": "2026-12-05T09:12:20+00:00"
   },
   {
    "id": "devpost-31734",
@@ -865,7 +820,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "394 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "395 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -913,7 +868,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "725 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "726 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -961,7 +916,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "561 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "562 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1009,7 +964,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "423 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "426 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1057,7 +1012,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "1854 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "1855 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1067,52 +1022,6 @@
    "fetch_error": null,
    "first_seen": "2026-12-01T01:56:40+00:00",
    "last_changed": "2026-12-01T01:56:40+00:00",
-   "last_checked": null
-  },
-  {
-   "id": "devpost-32248",
-   "source": "devpost",
-   "kind": "hackathon",
-   "org": "Monta Vista ",
-   "org_type": "other",
-   "featured": false,
-   "name": "Artificiathon 2026",
-   "url": "https://artificiathon-2026.devpost.com/",
-   "summary": "",
-   "region": "global",
-   "country": "",
-   "city": "",
-   "format": "online",
-   "class_years": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "nationality_ok": "unknown",
-   "enrollment_req": "any",
-   "funding": "",
-   "prize": "$ 0",
-   "team_size": "",
-   "themes": [
-    "Machine Learning/AI"
-   ],
-   "status": "open",
-   "window": [],
-   "deadline": "2026-12-05",
-   "verified": false,
-   "manual_check": false,
-   "deadline_confirmed": true,
-   "notes": "20 registered on Devpost. Check the official rules for country restrictions.",
-   "eligible_for_me": "check",
-   "elig_reasons": [
-    "Eligibility text not confirmed yet"
-   ],
-   "page_hash": null,
-   "elig_hash": null,
-   "fetch_error": null,
-   "first_seen": "2026-12-05T07:39:53+00:00",
-   "last_changed": "2026-12-05T07:39:53+00:00",
    "last_checked": null
   },
   {
@@ -1199,7 +1108,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "982 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "983 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1247,7 +1156,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "2159 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "2172 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1343,7 +1252,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "7613 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "7626 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1391,7 +1300,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "215 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "216 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1439,7 +1348,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "3408 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "3416 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1535,7 +1444,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "217 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "218 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1583,7 +1492,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "1096 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "1097 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1726,7 +1635,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "355 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "356 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1783,7 +1692,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-17T17:09:19+00:00",
-   "last_checked": "2026-12-05T07:40:07+00:00"
+   "last_checked": "2026-12-05T09:11:57+00:00"
   },
   {
    "id": "devpost-32017",
@@ -1965,7 +1874,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "295 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "296 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2023,7 +1932,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-12-04T20:46:49+00:00",
-   "last_checked": "2026-12-05T07:40:00+00:00"
+   "last_checked": "2026-12-05T09:11:50+00:00"
   },
   {
    "id": "devpost-32079",
@@ -2061,7 +1970,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "855 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "856 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2157,7 +2066,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "3411 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "3423 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2252,7 +2161,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "3742 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "3750 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2299,7 +2208,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "4317 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "4339 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2347,7 +2256,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "1342 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "1344 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2491,7 +2400,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "1133 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "1137 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2539,7 +2448,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "88 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "96 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2686,12 +2595,60 @@
    "elig_reasons": [
     "Eligibility text not confirmed yet"
    ],
-   "page_hash": "ac6c30df18e7fd93",
+   "page_hash": "2af9af7d0dcfb4d7",
    "elig_hash": "82ba26b6c0729d33",
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
-   "last_changed": "2026-12-05T07:39:53+00:00",
-   "last_checked": "2026-12-05T07:40:07+00:00"
+   "last_changed": "2026-12-05T09:11:43+00:00",
+   "last_checked": "2026-12-05T09:11:57+00:00"
+  },
+  {
+   "id": "devpost-31893",
+   "source": "devpost",
+   "kind": "hackathon",
+   "org": "Twilio",
+   "org_type": "other",
+   "featured": false,
+   "name": "Twilio Voice AI Hackathon",
+   "url": "https://twilio.devpost.com/",
+   "summary": "",
+   "region": "global",
+   "country": "",
+   "city": "",
+   "format": "online",
+   "class_years": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "nationality_ok": "unknown",
+   "enrollment_req": "any",
+   "funding": "",
+   "prize": "$ 30,000",
+   "team_size": "",
+   "themes": [
+    "Machine Learning/AI",
+    "Communication",
+    "Voice skills"
+   ],
+   "status": "open",
+   "window": [],
+   "deadline": "2027-01-25",
+   "verified": false,
+   "manual_check": false,
+   "deadline_confirmed": true,
+   "notes": "1053 registered on Devpost. Check the official rules for country restrictions.",
+   "eligible_for_me": "check",
+   "elig_reasons": [
+    "Eligibility text not confirmed yet"
+   ],
+   "page_hash": null,
+   "elig_hash": null,
+   "fetch_error": null,
+   "first_seen": "2026-12-05T09:11:43+00:00",
+   "last_changed": "2026-12-05T09:11:43+00:00",
+   "last_checked": null
   },
   {
    "id": "devpost-32282",
@@ -2777,7 +2734,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "63 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "64 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2825,7 +2782,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "481 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "483 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2880,7 +2837,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-11-17T17:44:54+00:00",
-   "last_checked": "2026-12-05T07:40:19+00:00"
+   "last_checked": "2026-12-05T09:12:08+00:00"
   },
   {
    "id": "citadel-discover-singapore",
@@ -2926,7 +2883,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-11-17T17:44:54+00:00",
-   "last_checked": "2026-12-05T07:40:19+00:00"
+   "last_checked": "2026-12-05T09:12:08+00:00"
   },
   {
    "id": "hrt-explore-singapore",
@@ -2973,7 +2930,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-11-17T17:44:54+00:00",
-   "last_checked": "2026-12-05T07:40:20+00:00"
+   "last_checked": "2026-12-05T09:12:08+00:00"
   },
   {
    "id": "jane-street-fttp-hkg",
@@ -3018,7 +2975,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-11-17T17:44:54+00:00",
-   "last_checked": "2026-12-05T07:40:19+00:00"
+   "last_checked": "2026-12-05T09:12:07+00:00"
   },
   {
    "id": "optiver-futurefocus-singapore",
@@ -3064,7 +3021,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-12-03T07:10:00+00:00",
-   "last_checked": "2026-12-05T07:40:19+00:00"
+   "last_checked": "2026-12-05T09:12:08+00:00"
   },
   {
    "id": "sig-discovery-hong-kong",
@@ -3109,7 +3066,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-11-17T17:44:54+00:00",
-   "last_checked": "2026-12-05T07:40:20+00:00"
+   "last_checked": "2026-12-05T09:12:08+00:00"
   },
   {
    "id": "jane-street-insight-hkg",
@@ -3157,7 +3114,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-12-01T01:56:40+00:00",
-   "last_checked": "2026-12-05T07:40:19+00:00"
+   "last_checked": "2026-12-05T09:12:07+00:00"
   },
   {
    "id": "jane-street-portal-sgp",
@@ -3204,7 +3161,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-11-24T22:23:42+00:00",
-   "last_checked": "2026-12-05T07:40:19+00:00"
+   "last_checked": "2026-12-05T09:12:08+00:00"
   },
   {
    "id": "jane-street-see-hkg",
@@ -3253,227 +3210,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-11-24T22:23:42+00:00",
-   "last_checked": "2026-12-05T07:40:18+00:00"
-  },
-  {
-   "id": "rss-https-forum-uit-edu-vn-t-internship-q1-geocomply-android-sec",
-   "source": "feed: UIT forum (latest)",
-   "kind": "internship",
-   "org": "UIT forum (latest)",
-   "org_type": "other",
-   "featured": false,
-   "name": "[Internship - Q1 - GeoComply] - Android Security Engineer Intern",
-   "url": "https://forum.uit.edu.vn/t/internship-q1-geocomply-android-security-engineer-intern/165208",
-   "summary": "About GeoComply We’re GeoComply! We are at the forefront of geolocation, cybersecurity, and anti-fraud innovation, developing and delivering cutting-edge technologies to help ensure regulatory compliance, combat bad onli…",
-   "region": "asia",
-   "country": "Vietnam",
-   "city": "",
-   "format": "in_person",
-   "class_years": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "nationality_ok": "vn_ok",
-   "enrollment_req": "any",
-   "funding": "",
-   "prize": "",
-   "team_size": "",
-   "themes": [],
-   "status": "unknown",
-   "window": [],
-   "deadline": null,
-   "verified": false,
-   "manual_check": false,
-   "deadline_confirmed": false,
-   "notes": "Internship posted on a Vietnamese university board.",
-   "eligible_for_me": "likely",
-   "elig_reasons": [
-    "Rules look open to students in Vietnam; not verified yet"
-   ],
-   "page_hash": null,
-   "elig_hash": null,
-   "fetch_error": null,
-   "first_seen": "2026-11-26T08:12:12+00:00",
-   "last_changed": "2026-11-26T08:12:12+00:00",
-   "last_checked": null
-  },
-  {
-   "id": "rss-https-forum-uit-edu-vn-t-internship-q1-geocomply-data-analys",
-   "source": "feed: UIT forum (latest)",
-   "kind": "internship",
-   "org": "UIT forum (latest)",
-   "org_type": "other",
-   "featured": false,
-   "name": "[Internship - Q1 - GeoComply] - Data Analyst Intern",
-   "url": "https://forum.uit.edu.vn/t/internship-q1-geocomply-data-analyst-intern/165206",
-   "summary": "About GeoComply We’re GeoComply! We are at the forefront of geolocation, cybersecurity, and anti-fraud innovation, developing and delivering cutting-edge technologies to help ensure regulatory compliance, combat bad onli…",
-   "region": "asia",
-   "country": "Vietnam",
-   "city": "",
-   "format": "in_person",
-   "class_years": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "nationality_ok": "vn_ok",
-   "enrollment_req": "any",
-   "funding": "",
-   "prize": "",
-   "team_size": "",
-   "themes": [],
-   "status": "unknown",
-   "window": [],
-   "deadline": null,
-   "verified": false,
-   "manual_check": false,
-   "deadline_confirmed": false,
-   "notes": "Internship posted on a Vietnamese university board.",
-   "eligible_for_me": "likely",
-   "elig_reasons": [
-    "Rules look open to students in Vietnam; not verified yet"
-   ],
-   "page_hash": null,
-   "elig_hash": null,
-   "fetch_error": null,
-   "first_seen": "2026-11-26T08:12:12+00:00",
-   "last_changed": "2026-11-26T08:12:12+00:00",
-   "last_checked": null
-  },
-  {
-   "id": "rss-https-forum-uit-edu-vn-t-internship-q1-geocomply-machine-lea",
-   "source": "feed: UIT forum (latest)",
-   "kind": "internship",
-   "org": "UIT forum (latest)",
-   "org_type": "other",
-   "featured": false,
-   "name": "[Internship - Q1 - GeoComply] - Machine Learning Engineer Intern",
-   "url": "https://forum.uit.edu.vn/t/internship-q1-geocomply-machine-learning-engineer-intern/165205",
-   "summary": "About GeoComply We’re GeoComply! We are at the forefront of geolocation, cybersecurity, and anti-fraud innovation, developing and delivering cutting-edge technologies to help ensure regulatory compliance, combat bad onli…",
-   "region": "asia",
-   "country": "Vietnam",
-   "city": "",
-   "format": "in_person",
-   "class_years": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "nationality_ok": "vn_ok",
-   "enrollment_req": "any",
-   "funding": "",
-   "prize": "",
-   "team_size": "",
-   "themes": [],
-   "status": "unknown",
-   "window": [],
-   "deadline": null,
-   "verified": false,
-   "manual_check": false,
-   "deadline_confirmed": false,
-   "notes": "Internship posted on a Vietnamese university board.",
-   "eligible_for_me": "likely",
-   "elig_reasons": [
-    "Rules look open to students in Vietnam; not verified yet"
-   ],
-   "page_hash": null,
-   "elig_hash": null,
-   "fetch_error": null,
-   "first_seen": "2026-11-26T08:12:12+00:00",
-   "last_changed": "2026-11-26T08:12:12+00:00",
-   "last_checked": null
-  },
-  {
-   "id": "rss-https-forum-uit-edu-vn-t-internship-q1-geocomply-qa-intern-a",
-   "source": "feed: UIT forum (latest)",
-   "kind": "internship",
-   "org": "UIT forum (latest)",
-   "org_type": "other",
-   "featured": false,
-   "name": "[Internship - Q1 - GeoComply] - QA Intern (Anti-Spoofing Testing)",
-   "url": "https://forum.uit.edu.vn/t/internship-q1-geocomply-qa-intern-anti-spoofing-testing/165204",
-   "summary": "About GeoComply We’re GeoComply! We are at the forefront of geolocation, cybersecurity, and anti-fraud innovation, developing and delivering cutting-edge technologies to help ensure regulatory compliance, combat bad onli…",
-   "region": "asia",
-   "country": "Vietnam",
-   "city": "",
-   "format": "in_person",
-   "class_years": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "nationality_ok": "vn_ok",
-   "enrollment_req": "any",
-   "funding": "",
-   "prize": "",
-   "team_size": "",
-   "themes": [],
-   "status": "unknown",
-   "window": [],
-   "deadline": null,
-   "verified": false,
-   "manual_check": false,
-   "deadline_confirmed": false,
-   "notes": "Internship posted on a Vietnamese university board.",
-   "eligible_for_me": "likely",
-   "elig_reasons": [
-    "Rules look open to students in Vietnam; not verified yet"
-   ],
-   "page_hash": null,
-   "elig_hash": null,
-   "fetch_error": null,
-   "first_seen": "2026-11-26T08:12:12+00:00",
-   "last_changed": "2026-11-26T08:12:12+00:00",
-   "last_checked": null
-  },
-  {
-   "id": "rss-https-forum-uit-edu-vn-t-ai-developer-internship-dis-1-hcmc-",
-   "source": "feed: UIT forum (latest)",
-   "kind": "internship",
-   "org": "UIT forum (latest)",
-   "org_type": "other",
-   "featured": false,
-   "name": "AI DEVELOPER INTERNSHIP - Dis. 1 HCMC - Có lương",
-   "url": "https://forum.uit.edu.vn/t/ai-developer-internship-dis-1-hcmc-co-luong/165238",
-   "summary": "1. Giới Thiệu AIOZ AI - Nghiên cứu Khoa Học đồng hành Phát triển Sản Phẩm . Với hơn 20 công trình nghiên cứu AI được peer-review, xếp hạng A/A* tại các hội nghị quốc tế hàng đầu như CVPR , ICCV , ECCV , SIGGRAPH và MICCA…",
-   "region": "asia",
-   "country": "Vietnam",
-   "city": "",
-   "format": "in_person",
-   "class_years": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "nationality_ok": "vn_ok",
-   "enrollment_req": "any",
-   "funding": "",
-   "prize": "",
-   "team_size": "",
-   "themes": [],
-   "status": "unknown",
-   "window": [],
-   "deadline": null,
-   "verified": false,
-   "manual_check": false,
-   "deadline_confirmed": false,
-   "notes": "Internship posted on a Vietnamese university board.",
-   "eligible_for_me": "likely",
-   "elig_reasons": [
-    "Rules look open to students in Vietnam; not verified yet"
-   ],
-   "page_hash": null,
-   "elig_hash": null,
-   "fetch_error": null,
-   "first_seen": "2026-11-27T08:23:38+00:00",
-   "last_changed": "2026-11-27T08:23:38+00:00",
-   "last_checked": null
+   "last_checked": "2026-12-05T09:12:06+00:00"
   },
   {
    "id": "simplify-33d712fe-87e1-49e6-ba71-1dd17d118d63",
@@ -3840,7 +3577,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-17T17:09:19+00:00",
-   "last_checked": "2026-12-05T07:40:18+00:00"
+   "last_checked": "2026-12-05T09:12:06+00:00"
   },
   {
    "id": "grab-internships",
@@ -3890,7 +3627,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-12-04T07:52:44+00:00",
-   "last_checked": "2026-12-05T07:40:13+00:00"
+   "last_checked": "2026-12-05T09:12:03+00:00"
   },
   {
    "id": "greenhouse-stripe-8186367",
@@ -4210,7 +3947,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-17T17:09:19+00:00",
-   "last_checked": "2026-12-05T07:40:15+00:00"
+   "last_checked": "2026-12-05T09:12:04+00:00"
   },
   {
    "id": "greenhouse-coinbase-8175873",
@@ -4435,7 +4172,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-17T17:09:19+00:00",
-   "last_checked": "2026-12-05T07:40:15+00:00"
+   "last_checked": "2026-12-05T09:12:05+00:00"
   },
   {
    "id": "gsoc",
@@ -4483,7 +4220,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-18T11:56:00+00:00",
    "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": "2026-12-05T07:40:28+00:00"
+   "last_checked": "2026-12-05T09:12:15+00:00"
   },
   {
    "id": "lfx-mentorship",
@@ -4532,7 +4269,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-18T11:56:00+00:00",
    "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": "2026-12-05T07:40:29+00:00"
+   "last_checked": "2026-12-05T09:12:15+00:00"
   },
   {
    "id": "mlh-fellowship",
@@ -4585,7 +4322,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-18T11:56:00+00:00",
    "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": "2026-12-05T07:40:30+00:00"
+   "last_checked": "2026-12-05T09:12:16+00:00"
   },
   {
    "id": "outreachy",
@@ -4633,7 +4370,368 @@
    "fetch_error": null,
    "first_seen": "2026-11-18T11:56:00+00:00",
    "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": "2026-12-05T07:40:29+00:00"
+   "last_checked": "2026-12-05T09:12:15+00:00"
+  },
+  {
+   "id": "citadel-asia-datathon",
+   "source": "registry",
+   "kind": "quant",
+   "org": "Citadel | Citadel Securities",
+   "org_type": "big_tech",
+   "featured": true,
+   "name": "Citadel Asia Datathon",
+   "url": "https://www.citadel.com/careers/programs-and-events/datathons/",
+   "summary": "Team data-science competition on real datasets; a recruiting event for quant research roles.",
+   "region": "asia",
+   "country": "",
+   "city": "",
+   "format": "hybrid",
+   "class_years": [
+    3,
+    4
+   ],
+   "nationality_ok": "global",
+   "enrollment_req": "vn_university_ok",
+   "funding": "free",
+   "prize": "",
+   "team_size": "",
+   "themes": [
+    "data science",
+    "quant research"
+   ],
+   "status": "upcoming",
+   "window": [
+    1,
+    2,
+    3,
+    8,
+    9,
+    10
+   ],
+   "deadline": null,
+   "verified": false,
+   "manual_check": false,
+   "deadline_confirmed": false,
+   "notes": "Undergraduates at universities in Asia/Asia-Pacific; the latest cycle wanted graduation between Dec 2026 and Jun 2028, so it usually suits year 3–4.",
+   "eligible_for_me": "check",
+   "elig_reasons": [
+    "Listed for years 3, 4, you are in year 2"
+   ],
+   "page_hash": null,
+   "elig_hash": null,
+   "fetch_error": "HTTP 403",
+   "first_seen": "2026-12-05T09:11:43+00:00",
+   "last_changed": "2026-12-05T09:11:43+00:00",
+   "last_checked": "2026-12-05T09:12:50+00:00"
+  },
+  {
+   "id": "cme-university-trading-challenge",
+   "source": "registry",
+   "kind": "quant",
+   "org": "CME Group",
+   "org_type": "big_tech",
+   "featured": true,
+   "name": "CME Group University Trading Challenge",
+   "url": "https://www.cmegroup.com/events/university-trading-challenge.html",
+   "summary": "Free online futures-trading competition on a simulated platform for university teams, held each October.",
+   "region": "global",
+   "country": "",
+   "city": "",
+   "format": "online",
+   "class_years": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "nationality_ok": "unknown",
+   "enrollment_req": "any",
+   "funding": "free",
+   "prize": "",
+   "team_size": "",
+   "themes": [
+    "futures",
+    "trading"
+   ],
+   "status": "upcoming",
+   "window": [
+    7,
+    8,
+    9
+   ],
+   "deadline": null,
+   "verified": false,
+   "manual_check": false,
+   "deadline_confirmed": false,
+   "notes": "2026 edition ran 4–30 October. Check the rules for country eligibility before registering.",
+   "eligible_for_me": "check",
+   "elig_reasons": [
+    "Eligibility text not confirmed yet"
+   ],
+   "page_hash": null,
+   "elig_hash": null,
+   "fetch_error": "ReadTimeout",
+   "first_seen": "2026-12-05T09:11:43+00:00",
+   "last_changed": "2026-12-05T09:11:43+00:00",
+   "last_checked": "2026-12-05T09:12:50+00:00"
+  },
+  {
+   "id": "imc-prosperity",
+   "source": "registry",
+   "kind": "quant",
+   "org": "IMC Trading",
+   "org_type": "big_tech",
+   "featured": true,
+   "name": "IMC Prosperity (global trading challenge)",
+   "url": "https://www.imc.com/ap/prosperity",
+   "summary": "Online algorithmic and manual trading game on a simulated market, about two weeks in April; teams of university students.",
+   "region": "global",
+   "country": "",
+   "city": "",
+   "format": "online",
+   "class_years": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "nationality_ok": "global",
+   "enrollment_req": "any",
+   "funding": "free",
+   "prize": "Cash prizes for the top teams",
+   "team_size": "1–5",
+   "themes": [
+    "trading",
+    "python",
+    "market making"
+   ],
+   "status": "upcoming",
+   "window": [
+    2,
+    3,
+    4
+   ],
+   "deadline": null,
+   "verified": false,
+   "manual_check": false,
+   "deadline_confirmed": false,
+   "notes": "Open to university STEM students worldwide (2026: Prosperity 4, 14–30 April). Top-25 teams are validated before prizes; staff of trading firms are excluded.",
+   "eligible_for_me": "likely",
+   "elig_reasons": [
+    "Rules look open to students in Vietnam; not verified yet"
+   ],
+   "page_hash": "ca0b2e0f602da9cc",
+   "elig_hash": "e098da69750c5403",
+   "fetch_error": null,
+   "first_seen": "2026-12-05T09:11:43+00:00",
+   "last_changed": "2026-12-05T09:11:43+00:00",
+   "last_checked": "2026-12-05T09:12:45+00:00"
+  },
+  {
+   "id": "worldquant-iqc",
+   "source": "registry",
+   "kind": "quant",
+   "org": "WorldQuant BRAIN",
+   "org_type": "big_tech",
+   "featured": true,
+   "name": "International Quant Championship (IQC)",
+   "url": "https://www.worldquant.com/iqc/",
+   "summary": "Build alpha signals on the WorldQuant BRAIN platform; online Stage 1, then national/regional rounds and a global final in Singapore.",
+   "region": "global",
+   "country": "",
+   "city": "",
+   "format": "hybrid",
+   "class_years": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "nationality_ok": "global",
+   "enrollment_req": "any",
+   "funding": "free",
+   "prize": "Prize pool plus BRAIN research-consultant offers",
+   "team_size": "1–4, same university",
+   "themes": [
+    "alpha research",
+    "quant finance"
+   ],
+   "status": "open",
+   "window": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "deadline": null,
+   "verified": false,
+   "manual_check": false,
+   "deadline_confirmed": false,
+   "notes": "University students and early-career professionals aged 18+. Vietnamese teams reached the 2024 and 2025 global finals. 2026 Stage 1 ran 17 March – 18 May.",
+   "eligible_for_me": "likely",
+   "elig_reasons": [
+    "Rules look open to students in Vietnam; not verified yet"
+   ],
+   "page_hash": "3395d0831ef4a12b",
+   "elig_hash": "bfb94bbd26e01368",
+   "fetch_error": null,
+   "first_seen": "2026-12-05T09:11:43+00:00",
+   "last_changed": "2026-12-05T09:11:43+00:00",
+   "last_checked": "2026-12-05T09:12:47+00:00"
+  },
+  {
+   "id": "rotman-retc",
+   "source": "registry",
+   "kind": "quant",
+   "org": "LUISS University",
+   "org_type": "university",
+   "featured": false,
+   "name": "Rotman European Trading Competition (RETC)",
+   "url": "https://retc.luiss.it/",
+   "summary": "Team trading competition in Rome using Rotman's trading cases; a stepping stone to RITC.",
+   "region": "europe",
+   "country": "Italy",
+   "city": "Rome",
+   "format": "in_person",
+   "class_years": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "nationality_ok": "unknown",
+   "enrollment_req": "unknown",
+   "funding": "fee_required",
+   "prize": "",
+   "team_size": "",
+   "themes": [
+    "trading"
+   ],
+   "status": "upcoming",
+   "window": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "deadline": "2027-06-30",
+   "verified": false,
+   "manual_check": false,
+   "deadline_confirmed": false,
+   "notes": "2027 edition 29–31 July in Rome; registration closes 30 June 2027 or when 42 teams have registered. Check whether non-European universities can enter.",
+   "eligible_for_me": "check",
+   "elig_reasons": [
+    "Eligibility text not confirmed yet"
+   ],
+   "page_hash": "baa5b44f39483537",
+   "elig_hash": "5ac5bdb2980f4cd7",
+   "fetch_error": null,
+   "first_seen": "2026-12-05T09:11:43+00:00",
+   "last_changed": "2026-12-05T09:11:43+00:00",
+   "last_checked": "2026-12-05T09:12:49+00:00"
+  },
+  {
+   "id": "rotman-ritc",
+   "source": "registry",
+   "kind": "quant",
+   "org": "University of Toronto, Rotman School",
+   "org_type": "university",
+   "featured": true,
+   "name": "Rotman International Trading Competition (RITC)",
+   "url": "https://inside.rotman.utoronto.ca/financelab/",
+   "summary": "Three-day team trading competition in Toronto (February) with case-based algorithmic and outcry trading; university teams from around the world.",
+   "region": "north_america",
+   "country": "Canada",
+   "city": "Toronto",
+   "format": "in_person",
+   "class_years": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "nationality_ok": "global",
+   "enrollment_req": "unknown",
+   "funding": "fee_required",
+   "prize": "",
+   "team_size": "",
+   "themes": [
+    "trading",
+    "algorithmic trading"
+   ],
+   "status": "upcoming",
+   "window": [
+    9,
+    10,
+    11
+   ],
+   "deadline": null,
+   "verified": false,
+   "manual_check": false,
+   "deadline_confirmed": false,
+   "notes": "Entry is per university team (often through a finance or trading club); 2026 top five included Chulalongkorn University. Check how a university registers a team.",
+   "eligible_for_me": "check",
+   "elig_reasons": [
+    "Entry is per university team (often through a finance or trading club); 2026 top five included Chulalongkorn University. Check how a university registers a team."
+   ],
+   "page_hash": "d1a9e15a94c4ef44",
+   "elig_hash": "e9fe391689af0432",
+   "fetch_error": null,
+   "first_seen": "2026-12-05T09:11:43+00:00",
+   "last_changed": "2026-12-05T09:11:43+00:00",
+   "last_checked": "2026-12-05T09:12:48+00:00"
+  },
+  {
+   "id": "stevens-hftc",
+   "source": "registry",
+   "kind": "quant",
+   "org": "Stevens Institute of Technology",
+   "org_type": "university",
+   "featured": false,
+   "name": "Stevens High Frequency Trading Competition",
+   "url": "https://fsc.stevens.edu/hftc/",
+   "summary": "Build a high-frequency trading algorithm in Python; technical assessment, then a March–May competition.",
+   "region": "global",
+   "country": "",
+   "city": "",
+   "format": "online",
+   "class_years": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "nationality_ok": "global",
+   "enrollment_req": "any",
+   "funding": "fee_required",
+   "prize": "$4,800 prize pool",
+   "team_size": "1–4",
+   "themes": [
+    "hft",
+    "python",
+    "algorithmic trading"
+   ],
+   "status": "open",
+   "window": [
+    12,
+    1,
+    2
+   ],
+   "deadline": "2027-02-15",
+   "verified": false,
+   "manual_check": false,
+   "deadline_confirmed": false,
+   "notes": "2027 listing says open to undergraduate and graduate students worldwide; $250 per team if selected; every member needs Python and GitHub.",
+   "eligible_for_me": "likely",
+   "elig_reasons": [
+    "Rules look open to students in Vietnam; not verified yet"
+   ],
+   "page_hash": "15c0ba072adc502c",
+   "elig_hash": "e3ca33fa1860eeee",
+   "fetch_error": null,
+   "first_seen": "2026-12-05T09:11:43+00:00",
+   "last_changed": "2026-12-05T09:11:43+00:00",
+   "last_checked": "2026-12-05T09:12:47+00:00"
   },
   {
    "id": "asean-undergraduate-scholarship",
@@ -4679,12 +4777,12 @@
    "elig_reasons": [
     "Rules look open to students in Vietnam; not verified yet"
    ],
-   "page_hash": "34b4ac9715a7c64a",
-   "elig_hash": "e3c60a91f573d81a",
+   "page_hash": "e3b0c44298fc1c14",
+   "elig_hash": "e3b0c44298fc1c14",
    "fetch_error": null,
    "first_seen": "2026-11-18T11:56:00+00:00",
-   "last_changed": "2026-12-04T07:52:44+00:00",
-   "last_checked": "2026-12-05T07:40:34+00:00"
+   "last_changed": "2026-12-05T09:11:43+00:00",
+   "last_checked": "2026-12-05T09:12:19+00:00"
   },
   {
    "id": "rss-https-opportunitiescorners-com-commonwealth-shared-scholarsh",
@@ -4778,7 +4876,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-18T11:56:00+00:00",
    "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": "2026-12-05T07:40:33+00:00"
+   "last_checked": "2026-12-05T09:12:19+00:00"
   },
   {
    "id": "gks-scholarship",
@@ -4827,7 +4925,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-18T11:56:00+00:00",
    "last_changed": "2026-12-04T07:52:44+00:00",
-   "last_checked": "2026-12-05T07:40:31+00:00"
+   "last_checked": "2026-12-05T09:12:16+00:00"
   },
   {
    "id": "rss-https-opportunitiescorners-com-kth-scholarship-in-sweden-202",
@@ -4919,7 +5017,7 @@
    "fetch_error": "HTTP 403",
    "first_seen": "2026-11-18T11:56:00+00:00",
    "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": "2026-12-05T07:40:30+00:00"
+   "last_checked": "2026-12-05T09:12:16+00:00"
   },
   {
    "id": "rss-https-opportunitydesk-org-2026-12-04-nlng-undergraduate-scho",
@@ -5011,51 +5109,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-20T00:36:13+00:00",
-   "last_checked": "2026-12-05T07:39:59+00:00"
-  },
-  {
-   "id": "rss-https-forum-uit-edu-vn-t-associate-forward-deployed-engineer",
-   "source": "feed: UIT forum (latest)",
-   "kind": "summer_research",
-   "org": "UIT forum (latest)",
-   "org_type": "other",
-   "featured": false,
-   "name": "Associate Forward Deployed Engineer",
-   "url": "https://forum.uit.edu.vn/t/associate-forward-deployed-engineer/165305",
-   "summary": "Join SynergieGlobal – Where Innovation Meets Opportunity SynergieGlobal (managed through SG Labs Co., Ltd.) is a global technology consulting firm grounded in strong engineering and real-world business context. We help c…",
-   "region": "asia",
-   "country": "Vietnam",
-   "city": "",
-   "format": "in_person",
-   "class_years": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "nationality_ok": "unknown",
-   "enrollment_req": "any",
-   "funding": "",
-   "prize": "",
-   "team_size": "",
-   "themes": [],
-   "status": "unknown",
-   "window": [],
-   "deadline": null,
-   "verified": false,
-   "manual_check": false,
-   "deadline_confirmed": false,
-   "notes": "No eligibility text found in the post. Read the official page before deciding.",
-   "eligible_for_me": "check",
-   "elig_reasons": [
-    "Eligibility text not confirmed yet"
-   ],
-   "page_hash": null,
-   "elig_hash": null,
-   "fetch_error": null,
-   "first_seen": "2026-12-03T07:10:00+00:00",
-   "last_changed": "2026-12-03T07:10:00+00:00",
-   "last_checked": null
+   "last_checked": "2026-12-05T09:11:50+00:00"
   },
   {
    "id": "mitacs-globalink",
@@ -5104,7 +5158,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-17T17:09:19+00:00",
-   "last_checked": "2026-12-05T07:39:53+00:00"
+   "last_checked": "2026-12-05T09:11:43+00:00"
   },
   {
    "id": "oist-internship",
@@ -5161,7 +5215,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-29T20:28:33+00:00",
-   "last_checked": "2026-12-05T07:39:54+00:00"
+   "last_checked": "2026-12-05T09:11:44+00:00"
   },
   {
    "id": "nsf-reu",
@@ -5210,7 +5264,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-17T17:09:19+00:00",
-   "last_checked": "2026-12-05T07:40:13+00:00"
+   "last_checked": "2026-12-05T09:12:03+00:00"
   },
   {
    "id": "eth-ssrf",
@@ -5258,7 +5312,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": "2026-12-05T07:39:53+00:00"
+   "last_checked": "2026-12-05T09:11:43+00:00"
   },
   {
    "id": "cern-summer-student",
@@ -5305,7 +5359,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-12-03T07:10:00+00:00",
-   "last_checked": "2026-12-05T07:39:57+00:00"
+   "last_checked": "2026-12-05T09:11:47+00:00"
   },
   {
    "id": "epfl-summer",
@@ -5353,7 +5407,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-12-01T01:56:40+00:00",
-   "last_checked": "2026-12-05T07:39:54+00:00"
+   "last_checked": "2026-12-05T09:11:44+00:00"
   },
   {
    "id": "utokyo-utrip",
@@ -5401,7 +5455,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": "2026-12-05T07:39:58+00:00"
+   "last_checked": "2026-12-05T09:11:49+00:00"
   },
   {
    "id": "kaust-vsrp",
@@ -5458,7 +5512,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-17T17:09:19+00:00",
-   "last_checked": "2026-12-05T07:39:55+00:00"
+   "last_checked": "2026-12-05T09:11:45+00:00"
   },
   {
    "id": "berkeley-summer-sessions",
@@ -5507,7 +5561,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-11-17T17:44:54+00:00",
-   "last_checked": "2026-12-05T07:40:21+00:00"
+   "last_checked": "2026-12-05T09:12:09+00:00"
   },
   {
    "id": "rss-https-opportunitiescorners-com-broad-summer-research-program",
@@ -5602,7 +5656,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-12-04T20:46:49+00:00",
-   "last_checked": "2026-12-05T07:40:23+00:00"
+   "last_checked": "2026-12-05T09:12:11+00:00"
   },
   {
    "id": "harvard-summer-school",
@@ -5652,7 +5706,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-12-02T02:17:29+00:00",
-   "last_checked": "2026-12-05T07:40:21+00:00"
+   "last_checked": "2026-12-05T09:12:09+00:00"
   },
   {
    "id": "lse-summer-school",
@@ -5702,7 +5756,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-12-04T07:52:44+00:00",
-   "last_checked": "2026-12-05T07:40:22+00:00"
+   "last_checked": "2026-12-05T09:12:10+00:00"
   },
   {
    "id": "rss-https-opportunitiescorners-com-merck-innovation-cup-summer-c",
@@ -5796,7 +5850,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": "2026-12-05T07:40:21+00:00"
+   "last_checked": "2026-12-05T09:12:09+00:00"
   },
   {
    "id": "ghc-scholarship",
@@ -5845,7 +5899,7 @@
    "fetch_error": "TooManyRedirects",
    "first_seen": "2026-11-18T11:56:00+00:00",
    "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": "2026-12-05T07:40:36+00:00"
+   "last_checked": "2026-12-05T09:12:20+00:00"
   },
   {
    "id": "microsoft-explore",
@@ -5891,7 +5945,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-12-02T02:17:29+00:00",
-   "last_checked": "2026-12-05T07:40:11+00:00"
+   "last_checked": "2026-12-05T09:12:01+00:00"
   },
   {
    "id": "google-step",
@@ -5937,10 +5991,172 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-12-01T01:56:40+00:00",
-   "last_checked": "2026-12-05T07:40:21+00:00"
+   "last_checked": "2026-12-05T09:12:09+00:00"
   }
  ],
  "changes": [
+  {
+   "type": "page_updated",
+   "id": "treehacks",
+   "name": "TreeHacks",
+   "kind": "hackathon",
+   "eligible_for_me": "check",
+   "detail": "",
+   "at": "2026-12-05T09:11:43+00:00"
+  },
+  {
+   "type": "page_updated",
+   "id": "asean-undergraduate-scholarship",
+   "name": "ASEAN Undergraduate Scholarship (NUS, NTU)",
+   "kind": "scholarship",
+   "eligible_for_me": "likely",
+   "detail": "",
+   "at": "2026-12-05T09:11:43+00:00"
+  },
+  {
+   "type": "new",
+   "id": "imc-prosperity",
+   "name": "IMC Prosperity (global trading challenge)",
+   "kind": "quant",
+   "eligible_for_me": "likely",
+   "detail": "",
+   "at": "2026-12-05T09:11:43+00:00"
+  },
+  {
+   "type": "new",
+   "id": "worldquant-iqc",
+   "name": "International Quant Championship (IQC)",
+   "kind": "quant",
+   "eligible_for_me": "likely",
+   "detail": "",
+   "at": "2026-12-05T09:11:43+00:00"
+  },
+  {
+   "type": "new",
+   "id": "stevens-hftc",
+   "name": "Stevens High Frequency Trading Competition",
+   "kind": "quant",
+   "eligible_for_me": "likely",
+   "detail": "",
+   "at": "2026-12-05T09:11:43+00:00"
+  },
+  {
+   "type": "new",
+   "id": "rotman-ritc",
+   "name": "Rotman International Trading Competition (RITC)",
+   "kind": "quant",
+   "eligible_for_me": "check",
+   "detail": "",
+   "at": "2026-12-05T09:11:43+00:00"
+  },
+  {
+   "type": "new",
+   "id": "rotman-retc",
+   "name": "Rotman European Trading Competition (RETC)",
+   "kind": "quant",
+   "eligible_for_me": "check",
+   "detail": "",
+   "at": "2026-12-05T09:11:43+00:00"
+  },
+  {
+   "type": "new",
+   "id": "citadel-asia-datathon",
+   "name": "Citadel Asia Datathon",
+   "kind": "quant",
+   "eligible_for_me": "check",
+   "detail": "",
+   "at": "2026-12-05T09:11:43+00:00"
+  },
+  {
+   "type": "new",
+   "id": "cme-university-trading-challenge",
+   "name": "CME Group University Trading Challenge",
+   "kind": "quant",
+   "eligible_for_me": "check",
+   "detail": "",
+   "at": "2026-12-05T09:11:43+00:00"
+  },
+  {
+   "type": "new",
+   "id": "devpost-31893",
+   "name": "Twilio Voice AI Hackathon",
+   "kind": "hackathon",
+   "eligible_for_me": "check",
+   "detail": "",
+   "at": "2026-12-05T09:11:43+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "rss-https-forum-uit-edu-vn-t-tdmu-moi-sv-tham-gia-cuoc-thi-sang-",
+   "name": "[TDMU] Mời SV tham gia cuộc thi sáng tác ca khúc“AI - Âm nhạc và quyền tác giả” dành cho học sinh, sinh viên\"",
+   "kind": "contest",
+   "eligible_for_me": "check",
+   "detail": "",
+   "at": "2026-12-05T09:11:43+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "devpost-32248",
+   "name": "Artificiathon 2026",
+   "kind": "hackathon",
+   "eligible_for_me": "check",
+   "detail": "",
+   "at": "2026-12-05T09:11:43+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "rss-https-forum-uit-edu-vn-t-internship-q1-geocomply-android-sec",
+   "name": "[Internship - Q1 - GeoComply] - Android Security Engineer Intern",
+   "kind": "internship",
+   "eligible_for_me": "likely",
+   "detail": "",
+   "at": "2026-12-05T09:11:43+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "rss-https-forum-uit-edu-vn-t-internship-q1-geocomply-data-analys",
+   "name": "[Internship - Q1 - GeoComply] - Data Analyst Intern",
+   "kind": "internship",
+   "eligible_for_me": "likely",
+   "detail": "",
+   "at": "2026-12-05T09:11:43+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "rss-https-forum-uit-edu-vn-t-internship-q1-geocomply-machine-lea",
+   "name": "[Internship - Q1 - GeoComply] - Machine Learning Engineer Intern",
+   "kind": "internship",
+   "eligible_for_me": "likely",
+   "detail": "",
+   "at": "2026-12-05T09:11:43+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "rss-https-forum-uit-edu-vn-t-internship-q1-geocomply-qa-intern-a",
+   "name": "[Internship - Q1 - GeoComply] - QA Intern (Anti-Spoofing Testing)",
+   "kind": "internship",
+   "eligible_for_me": "likely",
+   "detail": "",
+   "at": "2026-12-05T09:11:43+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "rss-https-forum-uit-edu-vn-t-ai-developer-internship-dis-1-hcmc-",
+   "name": "AI DEVELOPER INTERNSHIP - Dis. 1 HCMC - Có lương",
+   "kind": "internship",
+   "eligible_for_me": "likely",
+   "detail": "",
+   "at": "2026-12-05T09:11:43+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "rss-https-forum-uit-edu-vn-t-associate-forward-deployed-engineer",
+   "name": "Associate Forward Deployed Engineer",
+   "kind": "summer_research",
+   "eligible_for_me": "check",
+   "detail": "",
+   "at": "2026-12-05T09:11:43+00:00"
+  },
   {
    "type": "page_updated",
    "id": "treehacks",
@@ -7128,168 +7344,6 @@
    "eligible_for_me": "check",
    "detail": "",
    "at": "2026-11-29T20:28:33+00:00"
-  },
-  {
-   "type": "broken_link",
-   "id": "ibm-call-for-code",
-   "name": "Call for Code",
-   "kind": "challenge",
-   "eligible_for_me": "check",
-   "detail": "ConnectionError",
-   "at": "2026-11-29T20:28:33+00:00"
-  },
-  {
-   "type": "page_updated",
-   "id": "undergraduate-awards",
-   "name": "The Global Undergraduate Awards",
-   "kind": "challenge",
-   "eligible_for_me": "likely",
-   "detail": "",
-   "at": "2026-11-29T20:28:33+00:00"
-  },
-  {
-   "type": "page_updated",
-   "id": "gks-scholarship",
-   "name": "Global Korea Scholarship (GKS)",
-   "kind": "scholarship",
-   "eligible_for_me": "likely",
-   "detail": "",
-   "at": "2026-11-29T20:28:33+00:00"
-  },
-  {
-   "type": "deadline",
-   "id": "devpost-32133",
-   "name": "Creators AI Winter Challenge",
-   "kind": "hackathon",
-   "eligible_for_me": "check",
-   "detail": "2026-11-29 → 2026-11-30",
-   "at": "2026-11-29T20:28:33+00:00"
-  },
-  {
-   "type": "new",
-   "id": "devpost-32236",
-   "name": "thanksgiving thank you hackathon",
-   "kind": "hackathon",
-   "eligible_for_me": "check",
-   "detail": "",
-   "at": "2026-11-29T20:28:33+00:00"
-  },
-  {
-   "type": "new",
-   "id": "devpost-32265",
-   "name": "Innovate for Impact",
-   "kind": "hackathon",
-   "eligible_for_me": "check",
-   "detail": "",
-   "at": "2026-11-29T20:28:33+00:00"
-  },
-  {
-   "type": "removed",
-   "id": "devpost-30789",
-   "name": "Arbiter Hacks V1",
-   "kind": "hackathon",
-   "eligible_for_me": "check",
-   "detail": "",
-   "at": "2026-11-29T20:28:33+00:00"
-  },
-  {
-   "type": "removed",
-   "id": "devpost-32017",
-   "name": "Inceptrix 3.0",
-   "kind": "hackathon",
-   "eligible_for_me": "check",
-   "detail": "",
-   "at": "2026-11-29T20:28:33+00:00"
-  },
-  {
-   "type": "page_updated",
-   "id": "treehacks",
-   "name": "TreeHacks",
-   "kind": "hackathon",
-   "eligible_for_me": "check",
-   "detail": "",
-   "at": "2026-11-29T07:21:14+00:00"
-  },
-  {
-   "type": "page_updated",
-   "id": "asean-undergraduate-scholarship",
-   "name": "ASEAN Undergraduate Scholarship (NUS, NTU)",
-   "kind": "scholarship",
-   "eligible_for_me": "likely",
-   "detail": "",
-   "at": "2026-11-29T07:21:14+00:00"
-  },
-  {
-   "type": "new",
-   "id": "devpost-32017",
-   "name": "Inceptrix 3.0",
-   "kind": "hackathon",
-   "eligible_for_me": "check",
-   "detail": "",
-   "at": "2026-11-29T07:21:14+00:00"
-  },
-  {
-   "type": "new",
-   "id": "rss-https-forum-uit-edu-vn-t-tdmu-moi-sv-tham-gia-cuoc-thi-sang-",
-   "name": "[TDMU] Mời SV tham gia cuộc thi sáng tác ca khúc“AI - Âm nhạc và quyền tác giả” dành cho học sinh, sinh viên\"",
-   "kind": "contest",
-   "eligible_for_me": "check",
-   "detail": "",
-   "at": "2026-11-29T07:21:14+00:00"
-  },
-  {
-   "type": "removed",
-   "id": "devpost-31826",
-   "name": "Global AI Builder’s Challenge",
-   "kind": "hackathon",
-   "eligible_for_me": "check",
-   "detail": "",
-   "at": "2026-11-29T07:21:14+00:00"
-  },
-  {
-   "type": "page_updated",
-   "id": "oist-internship",
-   "name": "OIST Research Internship",
-   "kind": "summer_research",
-   "eligible_for_me": "likely",
-   "detail": "",
-   "at": "2026-11-28T19:58:25+00:00"
-  },
-  {
-   "type": "page_updated",
-   "id": "treehacks",
-   "name": "TreeHacks",
-   "kind": "hackathon",
-   "eligible_for_me": "check",
-   "detail": "",
-   "at": "2026-11-28T19:58:25+00:00"
-  },
-  {
-   "type": "page_updated",
-   "id": "undergraduate-awards",
-   "name": "The Global Undergraduate Awards",
-   "kind": "challenge",
-   "eligible_for_me": "likely",
-   "detail": "",
-   "at": "2026-11-28T19:58:25+00:00"
-  },
-  {
-   "type": "page_updated",
-   "id": "asean-undergraduate-scholarship",
-   "name": "ASEAN Undergraduate Scholarship (NUS, NTU)",
-   "kind": "scholarship",
-   "eligible_for_me": "likely",
-   "detail": "",
-   "at": "2026-11-28T19:58:25+00:00"
-  },
-  {
-   "type": "deadline",
-   "id": "devpost-32133",
-   "name": "Creators AI Winter Challenge",
-   "kind": "hackathon",
-   "eligible_for_me": "check",
-   "detail": "2026-11-28 → 2026-11-29",
-   "at": "2026-11-28T19:58:25+00:00"
   }
  ],
  "proposals": {},
@@ -7304,35 +7358,35 @@
    "fail_runs": 0,
    "zero_runs": 0,
    "ever_nonzero": true,
-   "last_ok": "2026-12-05T07:39:53+00:00",
-   "last_count": 54
+   "last_ok": "2026-12-05T09:11:43+00:00",
+   "last_count": 61
   },
   "devpost": {
    "fail_runs": 0,
    "zero_runs": 0,
    "ever_nonzero": true,
-   "last_ok": "2026-12-05T07:39:53+00:00",
+   "last_ok": "2026-12-05T09:11:43+00:00",
    "last_count": 40
   },
   "mlh": {
    "fail_runs": 0,
-   "zero_runs": 47,
+   "zero_runs": 48,
    "ever_nonzero": false,
-   "last_ok": "2026-12-05T07:39:53+00:00",
+   "last_ok": "2026-12-05T09:11:43+00:00",
    "last_count": 0
   },
   "simplify": {
    "fail_runs": 0,
    "zero_runs": 0,
    "ever_nonzero": true,
-   "last_ok": "2026-12-05T07:39:53+00:00",
+   "last_ok": "2026-12-05T09:11:43+00:00",
    "last_count": 4
   },
   "kaggle": {
    "fail_runs": 0,
-   "zero_runs": 46,
+   "zero_runs": 47,
    "ever_nonzero": false,
-   "last_ok": "2026-12-05T07:39:53+00:00",
+   "last_ok": "2026-12-05T09:11:43+00:00",
    "last_count": 0
   },
   "challenge.gov": {
@@ -7346,7 +7400,7 @@
    "fail_runs": 0,
    "zero_runs": 0,
    "ever_nonzero": true,
-   "last_ok": "2026-12-05T07:39:53+00:00",
+   "last_ok": "2026-12-05T09:11:43+00:00",
    "last_count": 2
   },
   "Opportunities for Youth": {
@@ -7360,7 +7414,7 @@
    "fail_runs": 0,
    "zero_runs": 0,
    "ever_nonzero": true,
-   "last_ok": "2026-12-05T07:39:53+00:00",
+   "last_ok": "2026-12-05T09:11:43+00:00",
    "last_count": 4
   },
   "UIT forum (latest)": {
@@ -7379,44 +7433,44 @@
   },
   "greenhouse:janestreet": {
    "fail_runs": 0,
-   "zero_runs": 47,
+   "zero_runs": 48,
    "ever_nonzero": false,
-   "last_ok": "2026-12-05T07:39:53+00:00",
+   "last_ok": "2026-12-05T09:11:43+00:00",
    "last_count": 0
   },
   "greenhouse:optiver": {
    "fail_runs": 0,
-   "zero_runs": 47,
+   "zero_runs": 48,
    "ever_nonzero": false,
-   "last_ok": "2026-12-05T07:39:53+00:00",
+   "last_ok": "2026-12-05T09:11:43+00:00",
    "last_count": 0
   },
   "greenhouse:imc": {
    "fail_runs": 0,
-   "zero_runs": 47,
+   "zero_runs": 48,
    "ever_nonzero": false,
-   "last_ok": "2026-12-05T07:39:53+00:00",
+   "last_ok": "2026-12-05T09:11:43+00:00",
    "last_count": 0
   },
   "greenhouse:stripe": {
    "fail_runs": 0,
    "zero_runs": 0,
    "ever_nonzero": true,
-   "last_ok": "2026-12-05T07:39:53+00:00",
+   "last_ok": "2026-12-05T09:11:43+00:00",
    "last_count": 3
   },
   "greenhouse:databricks": {
    "fail_runs": 0,
-   "zero_runs": 47,
+   "zero_runs": 48,
    "ever_nonzero": false,
-   "last_ok": "2026-12-05T07:39:53+00:00",
+   "last_ok": "2026-12-05T09:11:43+00:00",
    "last_count": 0
   },
   "greenhouse:coinbase": {
    "fail_runs": 0,
    "zero_runs": 0,
    "ever_nonzero": true,
-   "last_ok": "2026-12-05T07:39:53+00:00",
+   "last_ok": "2026-12-05T09:11:43+00:00",
    "last_count": 1
   },
   "greenhouse:airwallex": {
@@ -7430,28 +7484,28 @@
    "fail_runs": 0,
    "zero_runs": 0,
    "ever_nonzero": true,
-   "last_ok": "2026-12-05T07:39:53+00:00",
+   "last_ok": "2026-12-05T09:11:43+00:00",
    "last_count": 2
   },
   "greenhouse:jumptrading": {
    "fail_runs": 0,
    "zero_runs": 0,
    "ever_nonzero": true,
-   "last_ok": "2026-12-05T07:39:53+00:00",
+   "last_ok": "2026-12-05T09:11:43+00:00",
    "last_count": 4
   },
   "greenhouse:towerresearchcapital": {
    "fail_runs": 0,
    "zero_runs": 0,
    "ever_nonzero": true,
-   "last_ok": "2026-12-05T07:39:53+00:00",
+   "last_ok": "2026-12-05T09:11:43+00:00",
    "last_count": 3
   },
   "lever:binance": {
    "fail_runs": 0,
-   "zero_runs": 47,
+   "zero_runs": 48,
    "ever_nonzero": false,
-   "last_ok": "2026-12-05T07:39:53+00:00",
+   "last_ok": "2026-12-05T09:11:43+00:00",
    "last_count": 0
   },
   "lever:shopback": {
@@ -7463,9 +7517,9 @@
   },
   "lever:ninjavan": {
    "fail_runs": 0,
-   "zero_runs": 47,
+   "zero_runs": 48,
    "ever_nonzero": false,
-   "last_ok": "2026-12-05T07:39:53+00:00",
+   "last_ok": "2026-12-05T09:11:43+00:00",
    "last_count": 0
   }
  },
