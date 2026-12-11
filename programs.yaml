@@ -1009,6 +1009,7 @@ programs:
     themes: [algorithms, game ai, python]
     nationality_ok: global
     enrollment_req: vn_university_ok
+    manual_check: true
     notes: "The Asia track takes undergraduates aged 18+ who live in Asia or Asia-Pacific. Dates for the next Asia edition were not published yet (the 2026 Europe edition ran 21–28 April)."
 
   - id: iicpc-quantfest
@@ -1027,6 +1028,7 @@ programs:
     themes: [probability, algorithms, markets]
     nationality_ok: global
     enrollment_req: any
+    manual_check: true
     window: [6, 7, 8]
     notes: "Online prelims (2026: 23 Aug). The top 5 international students in the prelims go straight to the 4-day finals in Chennai (October), with travel, food and housing covered for international finalists. Check the international track's rules when registration opens."
 
@@ -1044,6 +1046,7 @@ programs:
     themes: [probability, math, puzzles]
     nationality_ok: global
     enrollment_req: any
+    manual_check: true
     window: [4, 5]
     notes: "2026 round 1 opened on Codeforces on 23 May. Watch Codeforces announcements for the next edition."
 
