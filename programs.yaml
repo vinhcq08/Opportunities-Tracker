@@ -245,7 +245,7 @@ programs:
     team_size: 1–4
     nationality_ok: unknown
     window: [1, 2, 3]
-    notes: The program has changed format in recent years; confirm it runs this season.
+    notes: 2026 ran through GDG on Campus chapters (registration March–April, finals June), and most listings were India-focused via Hack2skill. Check whether there is a track you can enter from Vietnam.
 
   - id: ibm-call-for-code
     kind: challenge
@@ -994,3 +994,127 @@ programs:
     enrollment_req: any
     window: [7, 8, 9]
     notes: "2026 edition ran 4–30 October. Check the rules for country eligibility before registering."
+
+  - id: citadel-terminal-asia
+    kind: quant
+    org: Citadel | Citadel Securities
+    org_type: big_tech
+    featured: true
+    name: Citadel Terminal (Asia & Asia-Pacific)
+    url: https://www.citadelsecurities.com/careers/programs-and-events/terminal/
+    summary: Week-long online coding competition where you program an algorithm to play Terminal, a strategy game; run by region.
+    region: asia
+    format: online
+    funding: free
+    themes: [algorithms, game ai, python]
+    nationality_ok: global
+    enrollment_req: vn_university_ok
+    notes: "The Asia track takes undergraduates aged 18+ who live in Asia or Asia-Pacific. Dates for the next Asia edition were not published yet (the 2026 Europe edition ran 21–28 April)."
+
+  - id: iicpc-quantfest
+    kind: quant
+    org: IICPC (co-sponsored by Jane Street)
+    org_type: other
+    featured: true
+    name: IICPC Global Quantfest
+    url: https://quantfest.iicpc.com/
+    summary: Three-stage contest in probability, algorithms and markets; problems written partly by people at Jane Street and other trading firms.
+    region: asia
+    country: India
+    city: Chennai
+    format: hybrid
+    funding: travel_covered
+    themes: [probability, algorithms, markets]
+    nationality_ok: global
+    enrollment_req: any
+    window: [6, 7, 8]
+    notes: "Online prelims (2026: 23 Aug). The top 5 international students in the prelims go straight to the 4-day finals in Chennai (October), with travel, food and housing covered for international finalists. Check the international track's rules when registration opens."
+
+  - id: derive-quant-circuit
+    kind: quant
+    org: AMS (sponsored by Jane Street)
+    org_type: other
+    featured: false
+    name: Derive (quantitative reasoning circuit)
+    url: https://codeforces.com/blog/JandJane
+    summary: Free three-round quantitative-reasoning contest run online on Codeforces.
+    region: global
+    format: online
+    funding: free
+    themes: [probability, math, puzzles]
+    nationality_ok: global
+    enrollment_req: any
+    window: [4, 5]
+    notes: "2026 round 1 opened on Codeforces on 23 May. Watch Codeforces announcements for the next edition."
+
+  # ---------------------------------------------------------------- company tech competitions
+  - id: jpmorgan-code-for-good-singapore
+    kind: hackathon
+    org: JPMorganChase
+    org_type: big_tech
+    featured: true
+    name: Code for Good (Singapore)
+    url: https://careers.jpmorgan.com/global/en/students/programs/code-for-good
+    summary: Two-day hackathon where student teams build software for a charity; strong performers are considered for JPMorganChase internships.
+    region: asia
+    country: Singapore
+    format: in_person
+    funding: free
+    team_size: "4–7"
+    themes: [software, social good]
+    nationality_ok: global
+    enrollment_req: unknown
+    window: [3, 4, 5, 6]
+    notes: "Past Singapore editions targeted students at universities in Singapore and set graduation-year windows. Check whether students from outside Singapore can apply; other editions run in Hong Kong, India, the UK and the US."
+
+  - id: huawei-ict-competition
+    kind: contest
+    org: Huawei
+    org_type: big_tech
+    featured: true
+    name: Huawei ICT Competition
+    url: https://www.huawei.com/minisite/ict-competition-2025-2026-global/en/
+    summary: "Networking, cloud and AI competition: online exam and national final, then Asia-Pacific regional and global finals in China."
+    region: asia
+    country: Vietnam
+    format: hybrid
+    funding: free
+    themes: [networking, cloud, ai]
+    nationality_ok: vn_ok
+    enrollment_req: vn_university_ok
+    window: [8, 9, 10]
+    notes: "Has a Vietnam national stage, and Vietnamese teams won top prizes at the 2025 Asia-Pacific final. Registration usually closes around end of October; ask your university's Huawei ICT Academy about this season's Vietnam dates."
+
+  - id: tcs-codevita
+    kind: contest
+    org: Tata Consultancy Services
+    org_type: big_tech
+    featured: true
+    name: TCS CodeVita
+    url: https://codevita.tcsapps.com/
+    summary: Global online programming contest in rounds, with a grand finale; one of the largest coding contests by entries.
+    region: global
+    format: online
+    funding: free
+    themes: [competitive programming]
+    nationality_ok: global
+    enrollment_req: any
+    window: [8, 9, 10, 11]
+    notes: "Open to science and engineering students at recognised institutions worldwide; Season 14 listed graduation years 2027–2030. Registration for Season 14 closed around 13 Nov 2026."
+
+  - id: alibaba-global-math
+    kind: contest
+    org: Alibaba DAMO Academy
+    org_type: big_tech
+    featured: true
+    name: Alibaba Global Mathematics Competition
+    url: https://damo.alibaba.com/alibaba-global-mathematics-competition
+    summary: Free online maths competition open to the public, with a preliminary round and a final; large cash prizes.
+    region: global
+    format: online
+    funding: free
+    themes: [math]
+    nationality_ok: global
+    enrollment_req: any
+    window: [3, 4]
+    notes: "Earlier editions had no entry requirements. Confirm that a 2027 edition runs and check its rules."
