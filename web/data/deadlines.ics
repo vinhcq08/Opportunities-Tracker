@@ -8,113 +8,8 @@ X-WR-TIMEZONE:Asia/Ho_Chi_Minh
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:devpost-31994@opportunity-tracker
-DTSTAMP:20261210T142550Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Deadline: AI OpenBuild
-DESCRIPTION:AI OpenBuild. Check rules. \nhttps://ai-openbuild.devpost.com/\
- nTracker: https://vinhcq08.github.io/Opportunities-Tracker/
-URL:https://ai-openbuild.devpost.com/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:AI OpenBuild closes in 14 days
-TRIGGER:-P14D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:AI OpenBuild closes in 3 days
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:devpost-32134@opportunity-tracker
-DTSTAMP:20261210T142550Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Deadline: Dev Winter of Creativity
-DESCRIPTION:Hackspire AI. Check rules. \nhttps://devwoc.devpost.com/\nTrack
- er: https://vinhcq08.github.io/Opportunities-Tracker/
-URL:https://devwoc.devpost.com/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Dev Winter of Creativity closes in 14 days
-TRIGGER:-P14D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Dev Winter of Creativity closes in 3 days
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:devpost-31797@opportunity-tracker
-DTSTAMP:20261210T142550Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Deadline: Green Shift Hacks
-DESCRIPTION:HackathonForEveryone. Check rules. \nhttps://green-shift-hacks.
- devpost.com/\nTracker: https://vinhcq08.github.io/Opportunities-Tracker/
-URL:https://green-shift-hacks.devpost.com/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Green Shift Hacks closes in 14 days
-TRIGGER:-P14D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Green Shift Hacks closes in 3 days
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:devpost-32061@opportunity-tracker
-DTSTAMP:20261210T142550Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Deadline: Peninsula Innovation Hackathon
-DESCRIPTION:bayhacks. Check rules. \nhttps://peninsula-innovation-hackathon
- .devpost.com/\nTracker: https://vinhcq08.github.io/Opportunities-Tracker/
-URL:https://peninsula-innovation-hackathon.devpost.com/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Peninsula Innovation Hackathon closes in 14 days
-TRIGGER:-P14D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Peninsula Innovation Hackathon closes in 3 days
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:devpost-31798@opportunity-tracker
-DTSTAMP:20261210T142550Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Deadline: Taskforge
-DESCRIPTION:HackathonForEveryone. Check rules. \nhttps://taskforge.devpost.
- com/\nTracker: https://vinhcq08.github.io/Opportunities-Tracker/
-URL:https://taskforge.devpost.com/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Taskforge closes in 14 days
-TRIGGER:-P14D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Taskforge closes in 3 days
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:devpost-31642@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: AWS MSP AI Hackathon
@@ -135,7 +30,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32133@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Creators AI Winter Challenge
@@ -157,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32024@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Relate by Neo4j Hackathon
@@ -178,7 +73,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31297@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Deadline: BUILD 4 ALL
@@ -198,8 +93,29 @@ TRIGGER:-P3D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:devpost-31767@opportunity-tracker
+DTSTAMP:20261211T091322Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Deadline: Westlake_Chaparrals_Hack
+DESCRIPTION:Westlake High School. Check rules. \nhttps://chaparrals.devpost
+ .com/\nTracker: https://vinhcq08.github.io/Opportunities-Tracker/
+URL:https://chaparrals.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Westlake_Chaparrals_Hack closes in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Westlake_Chaparrals_Hack closes in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:devpost-32072@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Deadline: InnovateHER Hackathon: Girls Who Code
@@ -220,7 +136,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31083@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: QNX Global Hackathon
@@ -241,7 +157,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32060@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Silicon Valley Buildathon
@@ -263,7 +179,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31960@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)
@@ -286,8 +202,29 @@ TRIGGER:-P3D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:devpost-32339@opportunity-tracker
+DTSTAMP:20261211T091322Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: Meltdown Hacks
+DESCRIPTION:Markham Hackers. Check rules. \nhttps://meltdown-hacks.devpost.
+ com/\nTracker: https://vinhcq08.github.io/Opportunities-Tracker/
+URL:https://meltdown-hacks.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meltdown Hacks closes in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meltdown Hacks closes in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:eth-ssrf@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline (unconfirmed): Student Summer Research Fellowship
@@ -310,7 +247,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31552@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: UGREEN Hackathon 2026 on AI NAS
@@ -330,8 +267,29 @@ TRIGGER:-P3D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:devpost-32066@opportunity-tracker
+DTSTAMP:20261211T091322Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Deadline: Arioron Think 2026
+DESCRIPTION:Arioron. Check rules. \nhttps://arioron-think-2026.devpost.com/
+ \nTracker: https://vinhcq08.github.io/Opportunities-Tracker/
+URL:https://arioron-think-2026.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Arioron Think 2026 closes in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Arioron Think 2026 closes in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:devpost-31480@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: AI Agents for Founders Challenge — HETIC 2026
@@ -354,7 +312,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32318@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Hack4Service: AcessHack
@@ -375,7 +333,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32265@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Innovate for Impact
@@ -397,7 +355,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32057@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Ryze Hacks 2026
@@ -418,7 +376,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32261@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Deadline: STEM For Tomorrow
@@ -439,7 +397,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31795@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deadline: AccessED Hacks
@@ -460,7 +418,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32218@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deadline: Global Perceive Drawing Challenge
@@ -481,7 +439,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32161@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deadline: Hackstead: Winterfest
@@ -502,7 +460,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-30789@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Deadline: Arbiter Hacks V1
@@ -523,7 +481,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31572@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Deadline: Codegeist 2026: Build with context. Ship with confidence.
@@ -546,7 +504,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32093@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: FRONTIER//26
@@ -567,7 +525,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32017@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Inceptrix 3.0
@@ -589,7 +547,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31972@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline: SLAY HACKS
@@ -610,7 +568,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:utokyo-utrip@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline (unconfirmed): UTRIP (UTokyo Research Internship Program)
@@ -633,7 +591,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32334@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Deadline: BioDiscovery: Exploring the Science of Life
@@ -653,8 +611,30 @@ TRIGGER:-P3D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:devpost-32369@opportunity-tracker
+DTSTAMP:20261211T091322Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Deadline: Computational Science Challenge
+DESCRIPTION:GlobalInnovationLeague. Check rules. \nhttps://computational-sc
+ ience.devpost.com/\nTracker: https://vinhcq08.github.io/Opportunities-Trac
+ ker/
+URL:https://computational-science.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Computational Science Challenge closes in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Computational Science Challenge closes in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:devpost-32370@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Deadline: Future Materials
@@ -675,7 +655,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31787@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Deadline: GenHacks
@@ -696,7 +676,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32337@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Deadline: GenomeX: Decoding the Blueprint of Life
@@ -717,7 +697,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32335@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Deadline: NeuroQuest - Exploring the Science of the Mind
@@ -738,8 +718,30 @@ TRIGGER:-P3D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:devpost-32372@opportunity-tracker
+DTSTAMP:20261211T091322Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Deadline: Smart Infrastructure
+DESCRIPTION:GlobalInnovationLeague. Check rules. \nhttps://smart-infrastruc
+ ture.devpost.com/\nTracker: https://vinhcq08.github.io/Opportunities-Track
+ er/
+URL:https://smart-infrastructure.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Smart Infrastructure closes in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Smart Infrastructure closes in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:devpost-32285@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Deadline: AI for Humanity
@@ -760,7 +762,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32282@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: UrbanForge: Engineering Tomorrow's Cities
@@ -781,7 +783,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32228@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: ConstructEd 2026
@@ -801,38 +803,68 @@ TRIGGER:-P3D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rss-https-opportunitydesk-org-2026-12-09-imf-research-analyst-pr@opport
+UID:rss-https-opportunitydesk-org-2026-12-11-icla-postdoctoral-resea@opport
  unity-tracker
-DTSTAMP:20261210T142550Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Deadline (unconfirmed): International Monetary Fund Research Analys
- t Program (RAP) 2027
-DESCRIPTION:Opportunity Desk. Check rules. Deadline: December 30\, 2026 App
- lications for the International Monetary Fund Research Analyst Program (RA
- P) 2027 are now open. The International Monetary Fund’s Research Analyst
-  Program (RAP) is a two-year opportunity fo…\nhttps://opportunitydesk.or
- g/2026/12/09/imf-research-analyst-program-2027/\nTracker: https://vinhcq08
- .github.io/Opportunities-Tracker/
-URL:https://opportunitydesk.org/2026/12/09/imf-research-analyst-program-202
- 7/
+DTSTAMP:20261211T091322Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline (unconfirmed): Institute for International and Comparative
+  Law in Africa (ICLA) Postdoctoral Research Fellowship 2027
+DESCRIPTION:Opportunity Desk. Check rules. Deadline: December 31\, 2026 App
+ lications are open for the Institute for International and Comparative Law
+  in Africa (ICLA) Postdoctoral Research Fellowship 2027. The Institute for
+  International and Comparative Law in Afr…\nhttps://opportunitydesk.org/
+ 2026/12/11/icla-postdoctoral-research-fellowship-2027/\nTracker: https://v
+ inhcq08.github.io/Opportunities-Tracker/
+URL:https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fello
+ wship-2027/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:International Monetary Fund Research Analyst Program (RAP) 2027
-  closes in 14 days
+DESCRIPTION:Institute for International and Comparative Law in Africa (ICLA
+ ) Postdoctoral Research Fellowship 2027 closes in 14 days
 TRIGGER:-P14D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:International Monetary Fund Research Analyst Program (RAP) 2027
-  closes in 3 days
+DESCRIPTION:Institute for International and Comparative Law in Africa (ICLA
+ ) Postdoctoral Research Fellowship 2027 closes in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rss-https-opportunitydesk-org-2026-12-11-un-ohchr-third-youth-hu@opport
+ unity-tracker
+DTSTAMP:20261211T091322Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline (unconfirmed): United Nations OHCHR Third Youth Human Righ
+ ts Challenge 2026
+DESCRIPTION:Opportunity Desk. Check rules. Deadline: December 31\, 2026 App
+ lications are open for the United Nations OHCHR Third Youth Human Rights C
+ hallenge 2026. In commemoration of the 2026 World Day for the Prevention o
+ f and Healing from Child Sexual Exploitat…\nhttps://opportunitydesk.org/
+ 2026/12/11/un-ohchr-third-youth-human-rights-challenge-2026/\nTracker: htt
+ ps://vinhcq08.github.io/Opportunities-Tracker/
+URL:https://opportunitydesk.org/2026/12/11/un-ohchr-third-youth-human-right
+ s-challenge-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:United Nations OHCHR Third Youth Human Rights Challenge 2026 cl
+ oses in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:United Nations OHCHR Third Youth Human Rights Challenge 2026 cl
+ oses in 3 days
 TRIGGER:-P3D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32231@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Zyrelyx Global AI Hackathon
@@ -853,7 +885,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32026@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: Open Agentic Web Challenge
@@ -874,7 +906,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31571@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: Cloud9 x JetBrains: Sky's The Limit Hackathon 2026
@@ -897,7 +929,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-30764@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Deadline: Syntax Summit
@@ -918,7 +950,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cern-summer-student@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Deadline (unconfirmed): Summer Student Programme
@@ -940,7 +972,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31893@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Deadline: Twilio Voice AI Hackathon
@@ -961,7 +993,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:harvard-summer-school@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Deadline (unconfirmed): Harvard Summer School
@@ -984,7 +1016,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:jane-street-fttp-hkg@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline (unconfirmed): First-year Trading and Technology Program (
@@ -1010,7 +1042,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:stevens-hftc@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline (unconfirmed): Stevens High Frequency Trading Competition
@@ -1033,7 +1065,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:imagine-cup@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline (unconfirmed): Imagine Cup
@@ -1055,7 +1087,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rotman-retc@opportunity-tracker
-DTSTAMP:20261210T142550Z
+DTSTAMP:20261211T091322Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Deadline (unconfirmed): Rotman European Trading Competition (RETC)
