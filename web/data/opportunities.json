@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T07:50:11+00:00",
+ "generated_at": "2026-12-15T10:02:41+00:00",
  "profile": {
   "country": "VN",
   "year": 2,
@@ -12,15 +12,15 @@
   "mlh": "0 items",
   "simplify": "4 items",
   "Opportunity Desk": "2 items",
-  "Opportunities Corners": "3 items",
+  "Opportunities Corners": "2 items",
   "greenhouse:janestreet": "0 items",
   "greenhouse:optiver": "0 items",
   "greenhouse:imc": "0 items",
-  "greenhouse:stripe": "3 items",
+  "greenhouse:stripe": "2 items",
   "greenhouse:databricks": "0 items",
   "greenhouse:coinbase": "0 items",
   "greenhouse:wehrtyou": "2 items",
-  "greenhouse:jumptrading": "4 items",
+  "greenhouse:jumptrading": "3 items",
   "greenhouse:towerresearchcapital": "3 items",
   "lever:binance": "0 items",
   "lever:ninjavan": "0 items",
@@ -74,7 +74,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-17T17:09:19+00:00",
-   "last_checked": "2026-12-14T07:50:28+00:00"
+   "last_checked": "2026-12-15T10:02:57+00:00"
   },
   {
    "id": "ibm-call-for-code",
@@ -127,7 +127,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-12-04T07:52:44+00:00",
-   "last_checked": "2026-12-14T07:50:28+00:00"
+   "last_checked": "2026-12-15T10:02:56+00:00"
   },
   {
    "id": "imagine-cup",
@@ -176,7 +176,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": "2026-12-14T07:50:26+00:00"
+   "last_checked": "2026-12-15T10:02:55+00:00"
   },
   {
    "id": "james-dyson-award",
@@ -226,7 +226,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-11-17T17:44:54+00:00",
-   "last_checked": "2026-12-14T07:50:43+00:00"
+   "last_checked": "2026-12-15T10:03:09+00:00"
   },
   {
    "id": "kaggle-competitions",
@@ -283,7 +283,51 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-17T17:09:19+00:00",
-   "last_checked": "2026-12-14T07:50:28+00:00"
+   "last_checked": "2026-12-15T10:02:57+00:00"
+  },
+  {
+   "id": "rss-https-opportunitydesk-org-2026-12-15-mit-climate-energy-priz",
+   "source": "feed: Opportunity Desk",
+   "kind": "challenge",
+   "org": "Opportunity Desk",
+   "org_type": "other",
+   "featured": false,
+   "name": "MIT Climate & Energy Prize 2027 ($100,000+ in prize money)",
+   "url": "https://opportunitydesk.org/2026/12/15/mit-climate-energy-prize-2027/",
+   "summary": "Deadline: January 4, 2027 Applications are open for the MIT Climate & Energy Prize 2027. The MIT Climate & Energy Prize competition seeks to move the world closer to net zero carbon emissions by empowering ambitious entr…",
+   "region": "global",
+   "country": "",
+   "city": "",
+   "format": "in_person",
+   "class_years": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "nationality_ok": "unknown",
+   "enrollment_req": "any",
+   "funding": "",
+   "prize": "",
+   "team_size": "",
+   "themes": [],
+   "status": "open",
+   "window": [],
+   "deadline": "2027-01-04",
+   "verified": false,
+   "manual_check": false,
+   "deadline_confirmed": false,
+   "notes": "No eligibility text found in the post. Read the official page before deciding.",
+   "eligible_for_me": "check",
+   "elig_reasons": [
+    "Eligibility text not confirmed yet"
+   ],
+   "page_hash": null,
+   "elig_hash": null,
+   "fetch_error": null,
+   "first_seen": "2026-12-15T10:02:41+00:00",
+   "last_changed": "2026-12-15T10:02:41+00:00",
+   "last_checked": null
   },
   {
    "id": "mit-solve",
@@ -332,51 +376,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-12-12T05:51:08+00:00",
-   "last_checked": "2026-12-14T07:50:26+00:00"
-  },
-  {
-   "id": "rss-https-opportunitiescorners-com-nexus-youth-exchange-2027",
-   "source": "feed: Opportunities Corners",
-   "kind": "challenge",
-   "org": "Opportunities Corners",
-   "org_type": "other",
-   "featured": false,
-   "name": "Nexus Youth Exchange 2027 in Italy | Fully Funded",
-   "url": "https://opportunitiescorners.com/nexus-youth-exchange-2027/",
-   "summary": "Applications are open for the Nexus Youth Exchange 2027 (NYE 2027), an international youth exchange and leadership program taking place in Milan, Italy, from 10 to 13 December 2027. Organized by the Nexus Public Policy I…",
-   "region": "global",
-   "country": "",
-   "city": "",
-   "format": "in_person",
-   "class_years": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "nationality_ok": "unknown",
-   "enrollment_req": "any",
-   "funding": "",
-   "prize": "",
-   "team_size": "",
-   "themes": [],
-   "status": "unknown",
-   "window": [],
-   "deadline": null,
-   "verified": false,
-   "manual_check": false,
-   "deadline_confirmed": false,
-   "notes": "No eligibility text found in the post. Read the official page before deciding.",
-   "eligible_for_me": "check",
-   "elig_reasons": [
-    "Eligibility text not confirmed yet"
-   ],
-   "page_hash": null,
-   "elig_hash": null,
-   "fetch_error": null,
-   "first_seen": "2026-12-11T09:13:22+00:00",
-   "last_changed": "2026-12-11T09:13:22+00:00",
-   "last_checked": null
+   "last_checked": "2026-12-15T10:02:55+00:00"
   },
   {
    "id": "openideo-challenges",
@@ -433,7 +433,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-12-04T07:52:44+00:00",
-   "last_checked": "2026-12-14T07:51:21+00:00"
+   "last_checked": "2026-12-15T10:03:47+00:00"
   },
   {
    "id": "google-solution-challenge",
@@ -481,7 +481,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-19T00:20:29+00:00",
-   "last_checked": "2026-12-14T07:50:27+00:00"
+   "last_checked": "2026-12-15T10:02:56+00:00"
   },
   {
    "id": "stanford-longevity-design-challenge",
@@ -529,7 +529,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-12-11T09:13:22+00:00",
-   "last_checked": "2026-12-14T07:50:43+00:00"
+   "last_checked": "2026-12-15T10:03:09+00:00"
   },
   {
    "id": "undergraduate-awards",
@@ -579,51 +579,7 @@
    "fetch_error": "SSLError",
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-12-08T18:16:46+00:00",
-   "last_checked": "2026-12-14T07:50:43+00:00"
-  },
-  {
-   "id": "rss-https-opportunitydesk-org-2026-12-11-un-ohchr-third-youth-hu",
-   "source": "feed: Opportunity Desk",
-   "kind": "challenge",
-   "org": "Opportunity Desk",
-   "org_type": "other",
-   "featured": false,
-   "name": "United Nations OHCHR Third Youth Human Rights Challenge 2026",
-   "url": "https://opportunitydesk.org/2026/12/11/un-ohchr-third-youth-human-rights-challenge-2026/",
-   "summary": "Deadline: December 31, 2026 Applications are open for the United Nations OHCHR Third Youth Human Rights Challenge 2026. In commemoration of the 2026 World Day for the Prevention of and Healing from Child Sexual Exploitat…",
-   "region": "global",
-   "country": "",
-   "city": "",
-   "format": "in_person",
-   "class_years": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "nationality_ok": "unknown",
-   "enrollment_req": "any",
-   "funding": "",
-   "prize": "",
-   "team_size": "",
-   "themes": [],
-   "status": "open",
-   "window": [],
-   "deadline": "2026-12-31",
-   "verified": false,
-   "manual_check": false,
-   "deadline_confirmed": false,
-   "notes": "No eligibility text found in the post. Read the official page before deciding.",
-   "eligible_for_me": "check",
-   "elig_reasons": [
-    "Eligibility text not confirmed yet"
-   ],
-   "page_hash": null,
-   "elig_hash": null,
-   "fetch_error": null,
-   "first_seen": "2026-12-11T09:13:22+00:00",
-   "last_changed": "2026-12-11T09:13:22+00:00",
-   "last_checked": null
+   "last_checked": "2026-12-15T10:03:09+00:00"
   },
   {
    "id": "xprize",
@@ -680,7 +636,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-12-11T09:13:22+00:00",
-   "last_checked": "2026-12-14T07:51:21+00:00"
+   "last_checked": "2026-12-15T10:03:47+00:00"
   },
   {
    "id": "alibaba-global-math",
@@ -729,7 +685,7 @@
    "fetch_error": null,
    "first_seen": "2026-12-11T15:39:35+00:00",
    "last_changed": "2026-12-11T15:39:35+00:00",
-   "last_checked": "2026-12-14T07:53:28+00:00"
+   "last_checked": "2026-12-15T10:05:53+00:00"
   },
   {
    "id": "huawei-ict-competition",
@@ -781,7 +737,7 @@
    "fetch_error": null,
    "first_seen": "2026-12-11T15:39:35+00:00",
    "last_changed": "2026-12-11T15:39:35+00:00",
-   "last_checked": "2026-12-14T07:53:25+00:00"
+   "last_checked": "2026-12-15T10:05:50+00:00"
   },
   {
    "id": "icpc-asia-vietnam",
@@ -830,7 +786,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-18T11:56:00+00:00",
    "last_changed": "2026-12-01T01:56:40+00:00",
-   "last_checked": "2026-12-14T07:51:27+00:00"
+   "last_checked": "2026-12-15T10:03:53+00:00"
   },
   {
    "id": "tcs-codevita",
@@ -881,7 +837,7 @@
    "fetch_error": null,
    "first_seen": "2026-12-11T15:39:35+00:00",
    "last_changed": "2026-12-12T22:04:40+00:00",
-   "last_checked": "2026-12-14T07:53:27+00:00"
+   "last_checked": "2026-12-15T10:05:52+00:00"
   },
   {
    "id": "vnoi-olympiad",
@@ -930,7 +886,7 @@
    "fetch_error": "HTTP 403",
    "first_seen": "2026-11-18T11:56:00+00:00",
    "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": "2026-12-14T07:51:28+00:00"
+   "last_checked": "2026-12-15T10:03:53+00:00"
   },
   {
    "id": "devpost-31734",
@@ -968,7 +924,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "93 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "100 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1016,7 +972,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "472 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "476 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1064,7 +1020,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "885 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "924 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1112,7 +1068,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "191 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "192 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1160,7 +1116,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "2327 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "2391 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1208,7 +1164,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "25 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "27 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1256,7 +1212,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "148 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "149 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1304,7 +1260,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "3280 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "3453 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1366,7 +1322,7 @@
    "fetch_error": null,
    "first_seen": "2026-12-11T15:39:35+00:00",
    "last_changed": "2026-12-11T15:39:35+00:00",
-   "last_checked": "2026-12-14T07:53:24+00:00"
+   "last_checked": "2026-12-15T10:05:49+00:00"
   },
   {
    "id": "devpost-31572",
@@ -1404,7 +1360,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "10339 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "10655 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1452,7 +1408,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "59 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "69 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1500,7 +1456,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "236 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "271 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1510,6 +1466,54 @@
    "fetch_error": null,
    "first_seen": "2026-12-09T20:51:26+00:00",
    "last_changed": "2026-12-09T20:51:26+00:00",
+   "last_checked": null
+  },
+  {
+   "id": "devpost-30455",
+   "source": "devpost",
+   "kind": "hackathon",
+   "org": "Cosmo Hacks",
+   "org_type": "other",
+   "featured": true,
+   "name": "Cosmo Hacks 2026",
+   "url": "https://cosmohacks.devpost.com/",
+   "summary": "",
+   "region": "global",
+   "country": "",
+   "city": "",
+   "format": "online",
+   "class_years": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "nationality_ok": "unknown",
+   "enrollment_req": "any",
+   "funding": "",
+   "prize": "$ 705",
+   "team_size": "",
+   "themes": [
+    "Beginner Friendly",
+    "Open Ended",
+    "Education"
+   ],
+   "status": "upcoming",
+   "window": [],
+   "deadline": "2027-01-18",
+   "verified": false,
+   "manual_check": false,
+   "deadline_confirmed": true,
+   "notes": "2957 registered on Devpost. Check the official rules for country restrictions.",
+   "eligible_for_me": "check",
+   "elig_reasons": [
+    "Eligibility text not confirmed yet"
+   ],
+   "page_hash": null,
+   "elig_hash": null,
+   "fetch_error": null,
+   "first_seen": "2026-12-15T10:02:41+00:00",
+   "last_changed": "2026-12-15T10:02:41+00:00",
    "last_checked": null
   },
   {
@@ -1544,11 +1548,11 @@
    ],
    "status": "open",
    "window": [],
-   "deadline": "2026-12-14",
+   "deadline": "2026-12-15",
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "310 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "315 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1557,53 +1561,7 @@
    "elig_hash": null,
    "fetch_error": null,
    "first_seen": "2026-12-14T07:50:11+00:00",
-   "last_changed": "2026-12-14T07:50:11+00:00",
-   "last_checked": null
-  },
-  {
-   "id": "devpost-32350",
-   "source": "devpost",
-   "kind": "hackathon",
-   "org": "Cal Poly San Luis Obispo",
-   "org_type": "other",
-   "featured": false,
-   "name": "CSAI RESEARCH | WINTER 26",
-   "url": "https://csai-research-winter-26.devpost.com/",
-   "summary": "",
-   "region": "global",
-   "country": "",
-   "city": "",
-   "format": "online",
-   "class_years": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "nationality_ok": "unknown",
-   "enrollment_req": "any",
-   "funding": "",
-   "prize": "$ 1,000",
-   "team_size": "",
-   "themes": [
-    "Machine Learning/AI"
-   ],
-   "status": "open",
-   "window": [],
-   "deadline": "2026-12-31",
-   "verified": false,
-   "manual_check": false,
-   "deadline_confirmed": true,
-   "notes": "31 registered on Devpost. Check the official rules for country restrictions.",
-   "eligible_for_me": "check",
-   "elig_reasons": [
-    "Eligibility text not confirmed yet"
-   ],
-   "page_hash": null,
-   "elig_hash": null,
-   "fetch_error": null,
-   "first_seen": "2026-12-14T07:50:11+00:00",
-   "last_changed": "2026-12-14T07:50:11+00:00",
+   "last_changed": "2026-12-15T10:02:41+00:00",
    "last_checked": null
   },
   {
@@ -1638,11 +1596,11 @@
    ],
    "status": "open",
    "window": [],
-   "deadline": "2026-12-14",
+   "deadline": "2026-12-15",
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "143 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "159 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1651,7 +1609,7 @@
    "elig_hash": null,
    "fetch_error": null,
    "first_seen": "2026-12-14T07:50:11+00:00",
-   "last_changed": "2026-12-14T07:50:11+00:00",
+   "last_changed": "2026-12-15T10:02:41+00:00",
    "last_checked": null
   },
   {
@@ -1690,7 +1648,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "371 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "379 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1738,7 +1696,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "56 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "58 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1786,7 +1744,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "1489 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "1535 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1834,7 +1792,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "159 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "163 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1882,7 +1840,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "74 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "81 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1930,7 +1888,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "96 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "104 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -1978,7 +1936,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "158 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "171 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2035,7 +1993,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-17T17:09:19+00:00",
-   "last_checked": "2026-12-14T07:50:25+00:00"
+   "last_checked": "2026-12-15T10:02:55+00:00"
   },
   {
    "id": "devpost-32161",
@@ -2072,7 +2030,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "209 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "215 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2120,7 +2078,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "379 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "421 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2168,7 +2126,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "169 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "173 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2216,7 +2174,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "212 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "222 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2274,7 +2232,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-12-14T07:50:11+00:00",
-   "last_checked": "2026-12-14T07:50:18+00:00"
+   "last_checked": "2026-12-15T10:02:48+00:00"
   },
   {
    "id": "devpost-32339",
@@ -2312,7 +2270,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "50 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "60 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2360,7 +2318,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "593 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "609 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2408,7 +2366,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "27 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "36 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2455,7 +2413,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "166 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "167 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2503,7 +2461,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "5773 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "6401 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2551,7 +2509,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "4993 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "5248 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2599,7 +2557,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "560 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "624 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2647,7 +2605,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "665 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "707 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2695,7 +2653,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "1416 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "1441 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2743,7 +2701,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "50 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "57 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2791,7 +2749,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "336 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "347 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2839,7 +2797,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "533 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "538 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2891,12 +2849,12 @@
    "elig_reasons": [
     "Eligibility text not confirmed yet"
    ],
-   "page_hash": "e7581c4e23d00c5b",
+   "page_hash": "32e4d65be9e97397",
    "elig_hash": "82ba26b6c0729d33",
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
-   "last_changed": "2026-12-14T07:50:11+00:00",
-   "last_checked": "2026-12-14T07:50:25+00:00"
+   "last_changed": "2026-12-15T10:02:41+00:00",
+   "last_checked": "2026-12-15T10:02:55+00:00"
   },
   {
    "id": "devpost-31893",
@@ -2934,7 +2892,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "3853 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "4181 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -2982,7 +2940,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "170 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "174 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -3030,7 +2988,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": true,
-   "notes": "845 registered on Devpost. Check the official rules for country restrictions.",
+   "notes": "925 registered on Devpost. Check the official rules for country restrictions.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -3085,7 +3043,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-11-17T17:44:54+00:00",
-   "last_checked": "2026-12-14T07:50:37+00:00"
+   "last_checked": "2026-12-15T10:03:05+00:00"
   },
   {
    "id": "citadel-discover-singapore",
@@ -3131,7 +3089,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-11-17T17:44:54+00:00",
-   "last_checked": "2026-12-14T07:50:37+00:00"
+   "last_checked": "2026-12-15T10:03:05+00:00"
   },
   {
    "id": "hrt-explore-singapore",
@@ -3178,7 +3136,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-11-17T17:44:54+00:00",
-   "last_checked": "2026-12-14T07:50:39+00:00"
+   "last_checked": "2026-12-15T10:03:05+00:00"
   },
   {
    "id": "jane-street-fttp-hkg",
@@ -3223,7 +3181,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-11-17T17:44:54+00:00",
-   "last_checked": "2026-12-14T07:50:37+00:00"
+   "last_checked": "2026-12-15T10:03:05+00:00"
   },
   {
    "id": "optiver-futurefocus-singapore",
@@ -3269,7 +3227,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-12-03T07:10:00+00:00",
-   "last_checked": "2026-12-14T07:50:37+00:00"
+   "last_checked": "2026-12-15T10:03:05+00:00"
   },
   {
    "id": "sig-discovery-hong-kong",
@@ -3314,7 +3272,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-11-17T17:44:54+00:00",
-   "last_checked": "2026-12-14T07:50:39+00:00"
+   "last_checked": "2026-12-15T10:03:05+00:00"
   },
   {
    "id": "jane-street-insight-hkg",
@@ -3362,7 +3320,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-12-01T01:56:40+00:00",
-   "last_checked": "2026-12-14T07:50:37+00:00"
+   "last_checked": "2026-12-15T10:03:05+00:00"
   },
   {
    "id": "jane-street-portal-sgp",
@@ -3409,7 +3367,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-12-12T05:51:08+00:00",
-   "last_checked": "2026-12-14T07:50:37+00:00"
+   "last_checked": "2026-12-15T10:03:05+00:00"
   },
   {
    "id": "jane-street-see-hkg",
@@ -3458,7 +3416,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-11-24T22:23:42+00:00",
-   "last_checked": "2026-12-14T07:50:36+00:00"
+   "last_checked": "2026-12-15T10:03:04+00:00"
   },
   {
    "id": "simplify-33d712fe-87e1-49e6-ba71-1dd17d118d63",
@@ -3583,50 +3541,6 @@
    "manual_check": false,
    "deadline_confirmed": false,
    "notes": "Posted 2026-08-28. Outside Vietnam: check whether the role sponsors a work or training pass.",
-   "eligible_for_me": "check",
-   "elig_reasons": [
-    "Eligibility text not confirmed yet"
-   ],
-   "page_hash": null,
-   "elig_hash": null,
-   "fetch_error": null,
-   "first_seen": "2026-11-18T11:56:00+00:00",
-   "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": null
-  },
-  {
-   "id": "greenhouse-jumptrading-8027939",
-   "source": "greenhouse",
-   "kind": "internship",
-   "org": "Jump Trading",
-   "org_type": "big_tech",
-   "featured": false,
-   "name": "Campus Quantitative Researcher (Intern)",
-   "url": "https://www.jumptrading.com/hr/job?gh_jid=8027939",
-   "summary": "",
-   "region": "asia",
-   "country": "Singapore",
-   "city": "Singapore",
-   "format": "in_person",
-   "class_years": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "nationality_ok": "unknown",
-   "enrollment_req": "any",
-   "funding": "",
-   "prize": "",
-   "team_size": "",
-   "themes": [],
-   "status": "open",
-   "window": [],
-   "deadline": null,
-   "verified": false,
-   "manual_check": false,
-   "deadline_confirmed": false,
-   "notes": "Posted 2026-08-18. Outside Vietnam: check whether the role sponsors a work or training pass.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -3825,7 +3739,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-17T17:09:19+00:00",
-   "last_checked": "2026-12-14T07:50:36+00:00"
+   "last_checked": "2026-12-15T10:03:04+00:00"
   },
   {
    "id": "grab-internships",
@@ -3875,51 +3789,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-12-04T07:52:44+00:00",
-   "last_checked": "2026-12-14T07:50:31+00:00"
-  },
-  {
-   "id": "greenhouse-stripe-8186367",
-   "source": "greenhouse",
-   "kind": "internship",
-   "org": "Stripe",
-   "org_type": "big_tech",
-   "featured": false,
-   "name": "Integration Reliability Engineer Intern, Technical Operations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8186367",
-   "summary": "",
-   "region": "asia",
-   "country": "Singapore",
-   "city": "Singapore",
-   "format": "in_person",
-   "class_years": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "nationality_ok": "unknown",
-   "enrollment_req": "any",
-   "funding": "",
-   "prize": "",
-   "team_size": "",
-   "themes": [],
-   "status": "open",
-   "window": [],
-   "deadline": null,
-   "verified": false,
-   "manual_check": false,
-   "deadline_confirmed": false,
-   "notes": "Posted 2026-11-19. Outside Vietnam: check whether the role sponsors a work or training pass.",
-   "eligible_for_me": "check",
-   "elig_reasons": [
-    "Eligibility text not confirmed yet"
-   ],
-   "page_hash": null,
-   "elig_hash": null,
-   "fetch_error": null,
-   "first_seen": "2026-11-18T11:56:00+00:00",
-   "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": null
+   "last_checked": "2026-12-15T10:03:00+00:00"
   },
   {
    "id": "greenhouse-towerresearchcapital-8138524",
@@ -4195,7 +4065,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-17T17:09:19+00:00",
-   "last_checked": "2026-12-14T07:50:32+00:00"
+   "last_checked": "2026-12-15T10:03:01+00:00"
   },
   {
    "id": "greenhouse-towerresearchcapital-8299894",
@@ -4376,7 +4246,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-17T17:09:19+00:00",
-   "last_checked": "2026-12-14T07:50:33+00:00"
+   "last_checked": "2026-12-15T10:03:02+00:00"
   },
   {
    "id": "gsoc",
@@ -4424,7 +4294,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-18T11:56:00+00:00",
    "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": "2026-12-14T07:51:21+00:00"
+   "last_checked": "2026-12-15T10:03:47+00:00"
   },
   {
    "id": "lfx-mentorship",
@@ -4473,7 +4343,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-18T11:56:00+00:00",
    "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": "2026-12-14T07:51:22+00:00"
+   "last_checked": "2026-12-15T10:03:48+00:00"
   },
   {
    "id": "mlh-fellowship",
@@ -4526,7 +4396,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-18T11:56:00+00:00",
    "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": "2026-12-14T07:51:23+00:00"
+   "last_checked": "2026-12-15T10:03:49+00:00"
   },
   {
    "id": "outreachy",
@@ -4569,12 +4439,12 @@
    "elig_reasons": [
     "Rules look open to students in Vietnam; not verified yet"
    ],
-   "page_hash": "33082fbf27ae7a15",
+   "page_hash": "306f54b1b95f07f6",
    "elig_hash": "69f42cbc7141973c",
    "fetch_error": null,
    "first_seen": "2026-11-18T11:56:00+00:00",
-   "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": "2026-12-14T07:51:21+00:00"
+   "last_changed": "2026-12-15T10:02:41+00:00",
+   "last_checked": "2026-12-15T10:03:47+00:00"
   },
   {
    "id": "citadel-asia-datathon",
@@ -4626,7 +4496,7 @@
    "fetch_error": "HTTP 403",
    "first_seen": "2026-12-05T09:11:43+00:00",
    "last_changed": "2026-12-05T09:11:43+00:00",
-   "last_checked": "2026-12-14T07:52:02+00:00"
+   "last_checked": "2026-12-15T10:04:28+00:00"
   },
   {
    "id": "citadel-terminal-asia",
@@ -4674,7 +4544,7 @@
    "fetch_error": null,
    "first_seen": "2026-12-11T15:39:35+00:00",
    "last_changed": "2026-12-11T15:39:35+00:00",
-   "last_checked": "2026-12-14T07:53:24+00:00"
+   "last_checked": "2026-12-15T10:05:49+00:00"
   },
   {
    "id": "cme-university-trading-challenge",
@@ -4725,7 +4595,7 @@
    "fetch_error": "ReadTimeout",
    "first_seen": "2026-12-05T09:11:43+00:00",
    "last_changed": "2026-12-05T09:11:43+00:00",
-   "last_checked": "2026-12-14T07:52:02+00:00"
+   "last_checked": "2026-12-15T10:04:28+00:00"
   },
   {
    "id": "derive-quant-circuit",
@@ -4776,7 +4646,7 @@
    "fetch_error": null,
    "first_seen": "2026-12-11T15:39:35+00:00",
    "last_changed": "2026-12-11T15:43:51+00:00",
-   "last_checked": "2026-12-14T07:53:24+00:00"
+   "last_checked": "2026-12-15T10:05:49+00:00"
   },
   {
    "id": "iicpc-quantfest",
@@ -4828,7 +4698,7 @@
    "fetch_error": null,
    "first_seen": "2026-12-11T15:39:35+00:00",
    "last_changed": "2026-12-11T15:43:51+00:00",
-   "last_checked": "2026-12-14T07:53:24+00:00"
+   "last_checked": "2026-12-15T10:05:49+00:00"
   },
   {
    "id": "imc-prosperity",
@@ -4880,7 +4750,7 @@
    "fetch_error": "HTTP 404",
    "first_seen": "2026-12-05T09:11:43+00:00",
    "last_changed": "2026-12-10T14:25:50+00:00",
-   "last_checked": "2026-12-14T07:51:57+00:00"
+   "last_checked": "2026-12-15T10:04:25+00:00"
   },
   {
    "id": "worldquant-iqc",
@@ -4932,7 +4802,7 @@
    "fetch_error": null,
    "first_seen": "2026-12-05T09:11:43+00:00",
    "last_changed": "2026-12-05T09:11:43+00:00",
-   "last_checked": "2026-12-14T07:52:00+00:00"
+   "last_checked": "2026-12-15T10:04:26+00:00"
   },
   {
    "id": "rotman-retc",
@@ -4983,7 +4853,7 @@
    "fetch_error": null,
    "first_seen": "2026-12-05T09:11:43+00:00",
    "last_changed": "2026-12-05T09:11:43+00:00",
-   "last_checked": "2026-12-14T07:52:01+00:00"
+   "last_checked": "2026-12-15T10:04:27+00:00"
   },
   {
    "id": "rotman-ritc",
@@ -5034,7 +4904,7 @@
    "fetch_error": null,
    "first_seen": "2026-12-05T09:11:43+00:00",
    "last_changed": "2026-12-09T20:51:26+00:00",
-   "last_checked": "2026-12-14T07:52:00+00:00"
+   "last_checked": "2026-12-15T10:04:26+00:00"
   },
   {
    "id": "stevens-hftc",
@@ -5086,7 +4956,7 @@
    "fetch_error": null,
    "first_seen": "2026-12-05T09:11:43+00:00",
    "last_changed": "2026-12-05T09:11:43+00:00",
-   "last_checked": "2026-12-14T07:52:00+00:00"
+   "last_checked": "2026-12-15T10:04:26+00:00"
   },
   {
    "id": "asean-undergraduate-scholarship",
@@ -5132,12 +5002,12 @@
    "elig_reasons": [
     "Rules look open to students in Vietnam; not verified yet"
    ],
-   "page_hash": "34b4ac9715a7c64a",
-   "elig_hash": "e3c60a91f573d81a",
+   "page_hash": "2b6c1fa41d45a55c",
+   "elig_hash": "f20370f1c7fdaae6",
    "fetch_error": null,
    "first_seen": "2026-11-18T11:56:00+00:00",
-   "last_changed": "2026-12-08T18:16:46+00:00",
-   "last_checked": "2026-12-14T07:51:26+00:00"
+   "last_changed": "2026-12-15T10:02:41+00:00",
+   "last_checked": "2026-12-15T10:03:53+00:00"
   },
   {
    "id": "erasmus-plus-exchange",
@@ -5187,7 +5057,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-18T11:56:00+00:00",
    "last_changed": "2026-12-09T03:48:03+00:00",
-   "last_checked": "2026-12-14T07:51:25+00:00"
+   "last_checked": "2026-12-15T10:03:52+00:00"
   },
   {
    "id": "gks-scholarship",
@@ -5232,55 +5102,11 @@
     "Rules look open to students in Vietnam; not verified yet"
    ],
    "page_hash": "b559fac22193e401",
-   "elig_hash": "aaf8825e0d22539c",
+   "elig_hash": "71fae9b35576e479",
    "fetch_error": null,
    "first_seen": "2026-11-18T11:56:00+00:00",
    "last_changed": "2026-12-14T07:50:11+00:00",
-   "last_checked": "2026-12-14T07:51:24+00:00"
-  },
-  {
-   "id": "rss-https-opportunitydesk-org-2026-12-11-icla-postdoctoral-resea",
-   "source": "feed: Opportunity Desk",
-   "kind": "scholarship",
-   "org": "Opportunity Desk",
-   "org_type": "other",
-   "featured": false,
-   "name": "Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027",
-   "url": "https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027/",
-   "summary": "Deadline: December 31, 2026 Applications are open for the Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027. The Institute for International and Comparative Law in Afr…",
-   "region": "global",
-   "country": "",
-   "city": "",
-   "format": "in_person",
-   "class_years": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "nationality_ok": "unknown",
-   "enrollment_req": "any",
-   "funding": "",
-   "prize": "",
-   "team_size": "",
-   "themes": [],
-   "status": "open",
-   "window": [],
-   "deadline": "2026-12-31",
-   "verified": false,
-   "manual_check": false,
-   "deadline_confirmed": false,
-   "notes": "No eligibility text found in the post. Read the official page before deciding.",
-   "eligible_for_me": "check",
-   "elig_reasons": [
-    "Eligibility text not confirmed yet"
-   ],
-   "page_hash": null,
-   "elig_hash": null,
-   "fetch_error": null,
-   "first_seen": "2026-12-11T09:13:22+00:00",
-   "last_changed": "2026-12-11T09:13:22+00:00",
-   "last_checked": null
+   "last_checked": "2026-12-15T10:03:49+00:00"
   },
   {
    "id": "mext-scholarship",
@@ -5328,18 +5154,62 @@
    "fetch_error": "HTTP 403",
    "first_seen": "2026-11-18T11:56:00+00:00",
    "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": "2026-12-14T07:51:23+00:00"
+   "last_checked": "2026-12-15T10:03:49+00:00"
   },
   {
-   "id": "rss-https-opportunitiescorners-com-woods-hole-summer-student-fel",
+   "id": "rss-https-opportunitydesk-org-2026-12-15-penn-tnc-sustainability",
+   "source": "feed: Opportunity Desk",
+   "kind": "scholarship",
+   "org": "Opportunity Desk",
+   "org_type": "other",
+   "featured": false,
+   "name": "Penn-TNC Sustainability and Conservation Science Postdoctoral Fellowship 2027 ($70,000 stipend)",
+   "url": "https://opportunitydesk.org/2026/12/15/penn-tnc-sustainability-and-conservation-science-postdoctoral-fellowship-2027/",
+   "summary": "Deadline: January 8, 2027 Applications are open for the Penn-TNC Sustainability and Conservation Science Postdoctoral Fellowship 2027. This postdoctoral fellowship program aims to bridge the excellence in academic resear…",
+   "region": "global",
+   "country": "",
+   "city": "",
+   "format": "in_person",
+   "class_years": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "nationality_ok": "unknown",
+   "enrollment_req": "any",
+   "funding": "",
+   "prize": "",
+   "team_size": "",
+   "themes": [],
+   "status": "open",
+   "window": [],
+   "deadline": "2027-01-08",
+   "verified": false,
+   "manual_check": false,
+   "deadline_confirmed": false,
+   "notes": "No eligibility text found in the post. Read the official page before deciding.",
+   "eligible_for_me": "check",
+   "elig_reasons": [
+    "Eligibility text not confirmed yet"
+   ],
+   "page_hash": null,
+   "elig_hash": null,
+   "fetch_error": null,
+   "first_seen": "2026-12-15T10:02:41+00:00",
+   "last_changed": "2026-12-15T10:02:41+00:00",
+   "last_checked": null
+  },
+  {
+   "id": "rss-https-opportunitiescorners-com-stipendium-hungaricum-scholar",
    "source": "feed: Opportunities Corners",
    "kind": "scholarship",
    "org": "Opportunities Corners",
    "org_type": "other",
    "featured": false,
-   "name": "Woods Hole Summer Student Fellowship 2027 USA (Fully Funded)",
-   "url": "https://opportunitiescorners.com/woods-hole-summer-student-fellowship-2027/",
-   "summary": "Applications are now open for the Woods Hole Summer Student Fellowship 2027 in the USA. The Woods Hole Summer Internship is a fully funded 10-week internship for international students from all countries. Each year, Wood…",
+   "name": "Stipendium Hungaricum Scholarship 2027/28 (Fully Funded)",
+   "url": "https://opportunitiescorners.com/stipendium-hungaricum-scholarship-2027/",
+   "summary": "Applications are now open for the Stipendium Hungaricum Scholarship 2027/28, the Hungarian Government’s prestigious scholarship programme for international students. The scholarship offers opportunities to pursue Bachelo…",
    "region": "global",
    "country": "",
    "city": "",
@@ -5362,7 +5232,7 @@
    "verified": false,
    "manual_check": false,
    "deadline_confirmed": false,
-   "notes": "Eligibility text found: …Summer Internship is a fully funded 10-week internship for international students from all countries. Each year, Woods Hole selects 25-30 stu… Read the official page before deciding.",
+   "notes": "Eligibility text found: …ungarian Government’s prestigious scholarship programme for international students. The scholarship offers opportunities to pursue Bachelor’s,… Read the official page before deciding.",
    "eligible_for_me": "check",
    "elig_reasons": [
     "Eligibility text not confirmed yet"
@@ -5370,8 +5240,8 @@
    "page_hash": null,
    "elig_hash": null,
    "fetch_error": null,
-   "first_seen": "2026-12-11T15:39:35+00:00",
-   "last_changed": "2026-12-11T15:39:35+00:00",
+   "first_seen": "2026-12-15T10:02:41+00:00",
+   "last_changed": "2026-12-15T10:02:41+00:00",
    "last_checked": null
   },
   {
@@ -5420,7 +5290,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-12-11T15:39:35+00:00",
-   "last_checked": "2026-12-14T07:50:18+00:00"
+   "last_checked": "2026-12-15T10:02:48+00:00"
   },
   {
    "id": "mitacs-globalink",
@@ -5469,7 +5339,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-17T17:09:19+00:00",
-   "last_checked": "2026-12-14T07:50:11+00:00"
+   "last_checked": "2026-12-15T10:02:41+00:00"
   },
   {
    "id": "oist-internship",
@@ -5526,7 +5396,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-29T20:28:33+00:00",
-   "last_checked": "2026-12-14T07:50:12+00:00"
+   "last_checked": "2026-12-15T10:02:42+00:00"
   },
   {
    "id": "nsf-reu",
@@ -5575,7 +5445,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-17T17:09:19+00:00",
-   "last_checked": "2026-12-14T07:50:30+00:00"
+   "last_checked": "2026-12-15T10:02:59+00:00"
   },
   {
    "id": "eth-ssrf",
@@ -5623,7 +5493,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": "2026-12-14T07:50:11+00:00"
+   "last_checked": "2026-12-15T10:02:42+00:00"
   },
   {
    "id": "cern-summer-student",
@@ -5670,7 +5540,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-12-11T15:39:35+00:00",
-   "last_checked": "2026-12-14T07:50:15+00:00"
+   "last_checked": "2026-12-15T10:02:45+00:00"
   },
   {
    "id": "epfl-summer",
@@ -5718,7 +5588,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-12-01T01:56:40+00:00",
-   "last_checked": "2026-12-14T07:50:12+00:00"
+   "last_checked": "2026-12-15T10:02:42+00:00"
   },
   {
    "id": "utokyo-utrip",
@@ -5766,7 +5636,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": "2026-12-14T07:50:16+00:00"
+   "last_checked": "2026-12-15T10:02:46+00:00"
   },
   {
    "id": "kaust-vsrp",
@@ -5823,7 +5693,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-11-17T17:09:19+00:00",
-   "last_checked": "2026-12-14T07:50:13+00:00"
+   "last_checked": "2026-12-15T10:02:44+00:00"
   },
   {
    "id": "berkeley-summer-sessions",
@@ -5872,7 +5742,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-12-09T20:51:26+00:00",
-   "last_checked": "2026-12-14T07:50:40+00:00"
+   "last_checked": "2026-12-15T10:03:07+00:00"
   },
   {
    "id": "cambridge-isp",
@@ -5923,7 +5793,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-12-08T18:16:46+00:00",
-   "last_checked": "2026-12-14T07:50:41+00:00"
+   "last_checked": "2026-12-15T10:03:08+00:00"
   },
   {
    "id": "rss-https-opportunitiescorners-com-desy-summer-student-program-2",
@@ -6017,7 +5887,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-12-02T02:17:29+00:00",
-   "last_checked": "2026-12-14T07:50:40+00:00"
+   "last_checked": "2026-12-15T10:03:06+00:00"
   },
   {
    "id": "lse-summer-school",
@@ -6067,7 +5937,7 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-12-04T07:52:44+00:00",
-   "last_checked": "2026-12-14T07:50:40+00:00"
+   "last_checked": "2026-12-15T10:03:07+00:00"
   },
   {
    "id": "stanford-summer-session",
@@ -6112,12 +5982,12 @@
    "elig_reasons": [
     "Rules look open to students in Vietnam; not verified yet"
    ],
-   "page_hash": "7c156571c50e336e",
-   "elig_hash": "c9c047fe641d47f6",
+   "page_hash": "0926afca912e8b21",
+   "elig_hash": "78b92ec5ffe3929a",
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
-   "last_changed": "2026-12-09T20:51:26+00:00",
-   "last_checked": "2026-12-14T07:50:39+00:00"
+   "last_changed": "2026-12-15T10:02:41+00:00",
+   "last_checked": "2026-12-15T10:03:06+00:00"
   },
   {
    "id": "ghc-scholarship",
@@ -6166,7 +6036,7 @@
    "fetch_error": "TooManyRedirects",
    "first_seen": "2026-11-18T11:56:00+00:00",
    "last_changed": "2026-11-18T11:56:00+00:00",
-   "last_checked": "2026-12-14T07:51:28+00:00"
+   "last_checked": "2026-12-15T10:03:53+00:00"
   },
   {
    "id": "microsoft-explore",
@@ -6208,11 +6078,11 @@
     "Requires enrollment at a US or Canadian university"
    ],
    "page_hash": "9567ac20172ce04b",
-   "elig_hash": "c5bed40407bb333d",
+   "elig_hash": "6de48090c790bcb0",
    "fetch_error": null,
    "first_seen": "2026-11-17T17:09:19+00:00",
    "last_changed": "2026-12-11T15:39:35+00:00",
-   "last_checked": "2026-12-14T07:50:29+00:00"
+   "last_checked": "2026-12-15T10:02:57+00:00"
   },
   {
    "id": "google-step",
@@ -6258,10 +6128,163 @@
    "fetch_error": null,
    "first_seen": "2026-11-17T17:44:54+00:00",
    "last_changed": "2026-12-01T01:56:40+00:00",
-   "last_checked": "2026-12-14T07:50:39+00:00"
+   "last_checked": "2026-12-15T10:03:06+00:00"
   }
  ],
  "changes": [
+  {
+   "type": "page_updated",
+   "id": "treehacks",
+   "name": "TreeHacks",
+   "kind": "hackathon",
+   "eligible_for_me": "check",
+   "detail": "",
+   "at": "2026-12-15T10:02:41+00:00"
+  },
+  {
+   "type": "page_updated",
+   "id": "stanford-summer-session",
+   "name": "Stanford Summer Session (incl. International Honors Program)",
+   "kind": "summer_school",
+   "eligible_for_me": "likely",
+   "detail": "",
+   "at": "2026-12-15T10:02:41+00:00"
+  },
+  {
+   "type": "page_updated",
+   "id": "outreachy",
+   "name": "Outreachy internships",
+   "kind": "open_source",
+   "eligible_for_me": "likely",
+   "detail": "",
+   "at": "2026-12-15T10:02:41+00:00"
+  },
+  {
+   "type": "page_updated",
+   "id": "asean-undergraduate-scholarship",
+   "name": "ASEAN Undergraduate Scholarship (NUS, NTU)",
+   "kind": "scholarship",
+   "eligible_for_me": "likely",
+   "detail": "",
+   "at": "2026-12-15T10:02:41+00:00"
+  },
+  {
+   "type": "new",
+   "id": "devpost-30455",
+   "name": "Cosmo Hacks 2026",
+   "kind": "hackathon",
+   "eligible_for_me": "check",
+   "detail": "",
+   "at": "2026-12-15T10:02:41+00:00"
+  },
+  {
+   "type": "deadline",
+   "id": "devpost-32133",
+   "name": "Creators AI Winter Challenge",
+   "kind": "hackathon",
+   "eligible_for_me": "check",
+   "detail": "2026-12-14 → 2026-12-15",
+   "at": "2026-12-15T10:02:41+00:00"
+  },
+  {
+   "type": "deadline",
+   "id": "devpost-32134",
+   "name": "Dev Winter of Creativity",
+   "kind": "hackathon",
+   "eligible_for_me": "check",
+   "detail": "2026-12-14 → 2026-12-15",
+   "at": "2026-12-15T10:02:41+00:00"
+  },
+  {
+   "type": "new",
+   "id": "rss-https-opportunitydesk-org-2026-12-15-mit-climate-energy-priz",
+   "name": "MIT Climate & Energy Prize 2027 ($100,000+ in prize money)",
+   "kind": "challenge",
+   "eligible_for_me": "check",
+   "detail": "",
+   "at": "2026-12-15T10:02:41+00:00"
+  },
+  {
+   "type": "new",
+   "id": "rss-https-opportunitydesk-org-2026-12-15-penn-tnc-sustainability",
+   "name": "Penn-TNC Sustainability and Conservation Science Postdoctoral Fellowship 2027 ($70,000 stipend)",
+   "kind": "scholarship",
+   "eligible_for_me": "check",
+   "detail": "",
+   "at": "2026-12-15T10:02:41+00:00"
+  },
+  {
+   "type": "new",
+   "id": "rss-https-opportunitiescorners-com-stipendium-hungaricum-scholar",
+   "name": "Stipendium Hungaricum Scholarship 2027/28 (Fully Funded)",
+   "kind": "scholarship",
+   "eligible_for_me": "check",
+   "detail": "",
+   "at": "2026-12-15T10:02:41+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "rss-https-opportunitiescorners-com-nexus-youth-exchange-2027",
+   "name": "Nexus Youth Exchange 2027 in Italy | Fully Funded",
+   "kind": "challenge",
+   "eligible_for_me": "check",
+   "detail": "",
+   "at": "2026-12-15T10:02:41+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "rss-https-opportunitydesk-org-2026-12-11-un-ohchr-third-youth-hu",
+   "name": "United Nations OHCHR Third Youth Human Rights Challenge 2026",
+   "kind": "challenge",
+   "eligible_for_me": "check",
+   "detail": "",
+   "at": "2026-12-15T10:02:41+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "devpost-32350",
+   "name": "CSAI RESEARCH | WINTER 26",
+   "kind": "hackathon",
+   "eligible_for_me": "check",
+   "detail": "",
+   "at": "2026-12-15T10:02:41+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "greenhouse-jumptrading-8027939",
+   "name": "Campus Quantitative Researcher (Intern)",
+   "kind": "internship",
+   "eligible_for_me": "check",
+   "detail": "",
+   "at": "2026-12-15T10:02:41+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "greenhouse-stripe-8186367",
+   "name": "Integration Reliability Engineer Intern, Technical Operations",
+   "kind": "internship",
+   "eligible_for_me": "check",
+   "detail": "",
+   "at": "2026-12-15T10:02:41+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "rss-https-opportunitydesk-org-2026-12-11-icla-postdoctoral-resea",
+   "name": "Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027",
+   "kind": "scholarship",
+   "eligible_for_me": "check",
+   "detail": "",
+   "at": "2026-12-15T10:02:41+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "rss-https-opportunitiescorners-com-woods-hole-summer-student-fel",
+   "name": "Woods Hole Summer Student Fellowship 2027 USA (Fully Funded)",
+   "kind": "scholarship",
+   "eligible_for_me": "check",
+   "detail": "",
+   "at": "2026-12-15T10:02:41+00:00"
+  },
   {
    "type": "page_updated",
    "id": "nasa-space-apps",
@@ -7458,165 +7481,12 @@
    "eligible_for_me": "likely",
    "detail": "",
    "at": "2026-12-08T01:56:41+00:00"
-  },
-  {
-   "type": "page_updated",
-   "id": "asean-undergraduate-scholarship",
-   "name": "ASEAN Undergraduate Scholarship (NUS, NTU)",
-   "kind": "scholarship",
-   "eligible_for_me": "likely",
-   "detail": "",
-   "at": "2026-12-08T01:56:41+00:00"
-  },
-  {
-   "type": "new",
-   "id": "devpost-31893",
-   "name": "Twilio Voice AI Hackathon",
-   "kind": "hackathon",
-   "eligible_for_me": "check",
-   "detail": "",
-   "at": "2026-12-08T01:56:41+00:00"
-  },
-  {
-   "type": "new",
-   "id": "devpost-32248",
-   "name": "Artificiathon 2026",
-   "kind": "hackathon",
-   "eligible_for_me": "check",
-   "detail": "",
-   "at": "2026-12-08T01:56:41+00:00"
-  },
-  {
-   "type": "new",
-   "id": "devpost-31767",
-   "name": "Westlake_Chaparrals_Hack",
-   "kind": "hackathon",
-   "eligible_for_me": "check",
-   "detail": "",
-   "at": "2026-12-08T01:56:41+00:00"
-  },
-  {
-   "type": "deadline",
-   "id": "devpost-31960",
-   "name": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
-   "kind": "hackathon",
-   "eligible_for_me": "check",
-   "detail": "2026-12-09 → 2026-12-16",
-   "at": "2026-12-08T01:56:41+00:00"
-  },
-  {
-   "type": "new",
-   "id": "devpost-32318",
-   "name": "Hack4Service: AcessHack",
-   "kind": "hackathon",
-   "eligible_for_me": "check",
-   "detail": "",
-   "at": "2026-12-08T01:56:41+00:00"
-  },
-  {
-   "type": "new",
-   "id": "devpost-32231",
-   "name": "Zyrelyx Global AI Hackathon",
-   "kind": "hackathon",
-   "eligible_for_me": "check",
-   "detail": "",
-   "at": "2026-12-08T01:56:41+00:00"
-  },
-  {
-   "type": "new",
-   "id": "rss-https-opportunitydesk-org-2026-12-07-cambridge-digital-minds",
-   "name": "Cambridge Digital Minds Fellowship 2027 (Funded)",
-   "kind": "scholarship",
-   "eligible_for_me": "check",
-   "detail": "",
-   "at": "2026-12-08T01:56:41+00:00"
-  },
-  {
-   "type": "removed",
-   "id": "devpost-32133",
-   "name": "Creators AI Winter Challenge",
-   "kind": "hackathon",
-   "eligible_for_me": "check",
-   "detail": "",
-   "at": "2026-12-08T01:56:41+00:00"
-  },
-  {
-   "type": "removed",
-   "id": "devpost-31973",
-   "name": "Deck the Pixels",
-   "kind": "hackathon",
-   "eligible_for_me": "check",
-   "detail": "",
-   "at": "2026-12-08T01:56:41+00:00"
-  },
-  {
-   "type": "removed",
-   "id": "devpost-32134",
-   "name": "Dev Winter of Creativity",
-   "kind": "hackathon",
-   "eligible_for_me": "check",
-   "detail": "",
-   "at": "2026-12-08T01:56:41+00:00"
-  },
-  {
-   "type": "removed",
-   "id": "devpost-32079",
-   "name": "Learn AR with SPECS",
-   "kind": "hackathon",
-   "eligible_for_me": "check",
-   "detail": "",
-   "at": "2026-12-08T01:56:41+00:00"
-  },
-  {
-   "type": "removed",
-   "id": "devpost-32326",
-   "name": "Minimalist Hack",
-   "kind": "hackathon",
-   "eligible_for_me": "check",
-   "detail": "",
-   "at": "2026-12-08T01:56:41+00:00"
-  },
-  {
-   "type": "removed",
-   "id": "rss-https-opportunitiescorners-com-commonwealth-shared-scholarsh",
-   "name": "Commonwealth Shared Scholarship 2027 in UK (Fully Funded)",
-   "kind": "scholarship",
-   "eligible_for_me": "check",
-   "detail": "",
-   "at": "2026-12-08T01:56:41+00:00"
-  },
-  {
-   "type": "removed",
-   "id": "rss-https-opportunitydesk-org-2026-12-04-nlng-undergraduate-scho",
-   "name": "NLNG Undergraduate Scholarship Scheme (UGSS) 2026/2027",
-   "kind": "scholarship",
-   "eligible_for_me": "check",
-   "detail": "",
-   "at": "2026-12-08T01:56:41+00:00"
-  },
-  {
-   "type": "page_updated",
-   "id": "nasa-space-apps",
-   "name": "International Space Apps Challenge",
-   "kind": "hackathon",
-   "eligible_for_me": "likely",
-   "detail": "",
-   "at": "2026-12-07T08:01:36+00:00"
-  },
-  {
-   "type": "page_updated",
-   "id": "gks-scholarship",
-   "name": "Global Korea Scholarship (GKS)",
-   "kind": "scholarship",
-   "eligible_for_me": "likely",
-   "detail": "",
-   "at": "2026-12-07T08:01:36+00:00"
   }
  ],
  "proposals": {},
  "claude_usage": {
   "months": {},
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "usd": 0.0,
   "pages": 0
  },
@@ -7625,35 +7495,35 @@
    "fail_runs": 0,
    "zero_runs": 0,
    "ever_nonzero": true,
-   "last_ok": "2026-12-14T07:50:11+00:00",
+   "last_ok": "2026-12-15T10:02:41+00:00",
    "last_count": 68
   },
   "devpost": {
    "fail_runs": 0,
    "zero_runs": 0,
    "ever_nonzero": true,
-   "last_ok": "2026-12-14T07:50:11+00:00",
+   "last_ok": "2026-12-15T10:02:41+00:00",
    "last_count": 40
   },
   "mlh": {
    "fail_runs": 0,
-   "zero_runs": 64,
+   "zero_runs": 65,
    "ever_nonzero": false,
-   "last_ok": "2026-12-14T07:50:11+00:00",
+   "last_ok": "2026-12-15T10:02:41+00:00",
    "last_count": 0
   },
   "simplify": {
    "fail_runs": 0,
    "zero_runs": 0,
    "ever_nonzero": true,
-   "last_ok": "2026-12-14T07:50:11+00:00",
+   "last_ok": "2026-12-15T10:02:41+00:00",
    "last_count": 4
   },
   "kaggle": {
    "fail_runs": 0,
-   "zero_runs": 63,
+   "zero_runs": 64,
    "ever_nonzero": false,
-   "last_ok": "2026-12-14T07:50:11+00:00",
+   "last_ok": "2026-12-15T10:02:41+00:00",
    "last_count": 0
   },
   "challenge.gov": {
@@ -7667,7 +7537,7 @@
    "fail_runs": 0,
    "zero_runs": 0,
    "ever_nonzero": true,
-   "last_ok": "2026-12-14T07:50:11+00:00",
+   "last_ok": "2026-12-15T10:02:41+00:00",
    "last_count": 2
   },
   "Opportunities for Youth": {
@@ -7681,8 +7551,8 @@
    "fail_runs": 0,
    "zero_runs": 0,
    "ever_nonzero": true,
-   "last_ok": "2026-12-14T07:50:11+00:00",
-   "last_count": 3
+   "last_ok": "2026-12-15T10:02:41+00:00",
+   "last_count": 2
   },
   "UIT forum (latest)": {
    "fail_runs": 0,
@@ -7700,44 +7570,44 @@
   },
   "greenhouse:janestreet": {
    "fail_runs": 0,
-   "zero_runs": 64,
+   "zero_runs": 65,
    "ever_nonzero": false,
-   "last_ok": "2026-12-14T07:50:11+00:00",
+   "last_ok": "2026-12-15T10:02:41+00:00",
    "last_count": 0
   },
   "greenhouse:optiver": {
    "fail_runs": 0,
-   "zero_runs": 64,
+   "zero_runs": 65,
    "ever_nonzero": false,
-   "last_ok": "2026-12-14T07:50:11+00:00",
+   "last_ok": "2026-12-15T10:02:41+00:00",
    "last_count": 0
   },
   "greenhouse:imc": {
    "fail_runs": 0,
-   "zero_runs": 64,
+   "zero_runs": 65,
    "ever_nonzero": false,
-   "last_ok": "2026-12-14T07:50:11+00:00",
+   "last_ok": "2026-12-15T10:02:41+00:00",
    "last_count": 0
   },
   "greenhouse:stripe": {
    "fail_runs": 0,
    "zero_runs": 0,
    "ever_nonzero": true,
-   "last_ok": "2026-12-14T07:50:11+00:00",
-   "last_count": 3
+   "last_ok": "2026-12-15T10:02:41+00:00",
+   "last_count": 2
   },
   "greenhouse:databricks": {
    "fail_runs": 0,
-   "zero_runs": 64,
+   "zero_runs": 65,
    "ever_nonzero": false,
-   "last_ok": "2026-12-14T07:50:11+00:00",
+   "last_ok": "2026-12-15T10:02:41+00:00",
    "last_count": 0
   },
   "greenhouse:coinbase": {
    "fail_runs": 0,
-   "zero_runs": 10,
+   "zero_runs": 11,
    "ever_nonzero": true,
-   "last_ok": "2026-12-14T07:50:11+00:00",
+   "last_ok": "2026-12-15T10:02:41+00:00",
    "last_count": 0
   },
   "greenhouse:airwallex": {
@@ -7751,28 +7621,28 @@
    "fail_runs": 0,
    "zero_runs": 0,
    "ever_nonzero": true,
-   "last_ok": "2026-12-14T07:50:11+00:00",
+   "last_ok": "2026-12-15T10:02:41+00:00",
    "last_count": 2
   },
   "greenhouse:jumptrading": {
    "fail_runs": 0,
    "zero_runs": 0,
    "ever_nonzero": true,
-   "last_ok": "2026-12-14T07:50:11+00:00",
-   "last_count": 4
+   "last_ok": "2026-12-15T10:02:41+00:00",
+   "last_count": 3
   },
   "greenhouse:towerresearchcapital": {
    "fail_runs": 0,
    "zero_runs": 0,
    "ever_nonzero": true,
-   "last_ok": "2026-12-14T07:50:11+00:00",
+   "last_ok": "2026-12-15T10:02:41+00:00",
    "last_count": 3
   },
   "lever:binance": {
    "fail_runs": 0,
-   "zero_runs": 64,
+   "zero_runs": 65,
    "ever_nonzero": false,
-   "last_ok": "2026-12-14T07:50:11+00:00",
+   "last_ok": "2026-12-15T10:02:41+00:00",
    "last_count": 0
   },
   "lever:shopback": {
@@ -7784,9 +7654,9 @@
   },
   "lever:ninjavan": {
    "fail_runs": 0,
-   "zero_runs": 64,
+   "zero_runs": 65,
    "ever_nonzero": false,
-   "last_ok": "2026-12-14T07:50:11+00:00",
+   "last_ok": "2026-12-15T10:02:41+00:00",
    "last_count": 0
   }
  },
